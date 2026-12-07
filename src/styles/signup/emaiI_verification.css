@@ -1,15 +1,13 @@
 main {
-    width: 90%;
+    width: 350px;
 }
 
 header {
     display: flex;
     flex-direction: row;
-    width: 90%;
+    width: 350px;
     margin-top: 10px;
     align-items: center;
-    align-items: center;
-    min-width: 90px;
 }
 
 .right-side {
@@ -17,7 +15,7 @@ header {
     justify-content: flex-start;
     align-items: center;
     flex: 1;
-
+    
 }
 
 .left-side {
@@ -53,7 +51,7 @@ header {
     font-size: 14px;
     font-weight: 700;
     transition: 0.4s ease;
-
+    
 }
 
 .login-btn:hover {
@@ -128,7 +126,7 @@ header {
     width: 90%;
 }
 
-.hero-content span{
+.hero-content span {
     font-size: medium;
     font-weight: 700;
     font-size: 12px;
@@ -143,8 +141,6 @@ header {
 }
 
 #verified-btn {
-    display: flex;
-    align-items: center;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -193,4 +189,82 @@ header {
 
 .requet-section button:active {
     transform: scale(0.97);
+}
+
+/* =========================
+   large screen 
+========================= */
+
+@media (min-width: 500px) {
+    main {
+        width: 90%;
+    }
+    
+    header {
+        width: 90%;
+        margin-top: 10px;
+    }
+    
+    .right-side h1 {
+        font-size: 50px;
+        margin-left: -10px;
+    }
+    
+    .login-btn {
+        width: 100%;
+        padding: 14px 35px;
+        border-radius: 30px;
+        font-size: 25px;
+        font-weight: 700;
+    }
+    
+    .signup-btn {
+        width: 100%;
+        padding: 14px 35px;
+        border-radius: 30px;
+        font-size: 25px;
+        font-weight: 700;
+    }
+    
+    .email-lcon span {
+        font-size: 350px;
+        color: rgb(12, 12, 85);
+    }
+    
+    .hero-content span {
+        font-size: medium;
+        font-weight: 700;
+        font-size: 18px;
+        color: green;
+        display: none;
+    }
+    
+    .hero-content h2 {
+        font-size: 50px;
+    }
+    
+    .hero-content p {
+        font-size: 25px;
+    }
+    
+    .user-email {
+        font-size: 19px;
+    }
+    
+    #verified-btn {
+        width: 100%;
+        padding: 20px 13px;
+        border-radius: 40px;
+        font-size: 25px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+    
+    .requet-section span {
+        font-size: 17px;
+    }
+    
+    .requet-section button {
+        font-size: 24px;
+    }
 }

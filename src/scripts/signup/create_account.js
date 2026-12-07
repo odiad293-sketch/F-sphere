@@ -75,7 +75,7 @@ export const createAccount = async () => {
         const userRef = doc(db, 'users', user.uid);
 
         await setDoc(userRef, {
-            email: email,
+            email: user.email,
             firstName: fistName,
             lastName: lastName,
             createdAt: serverTimestamp(),

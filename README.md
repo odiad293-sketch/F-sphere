@@ -25,6 +25,10 @@ Fsphere is currently under active development.
 
 The initial development focuses on establishing the application's authentication system and core infrastructure.
 
+<p align="center">
+  <img src="src/images/signup_preview.png" alt="F-Sphere Preview" width="600">
+</p>
+
 Planned core features include:
 
 - User registration and authentication.

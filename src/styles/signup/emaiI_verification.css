@@ -1,11 +1,11 @@
 main {
-    width: 350px;
+    width: 400px;
 }
 
 header {
     display: flex;
     flex-direction: row;
-    width: 350px;
+    width: 400px;
     margin-top: 10px;
     align-items: center;
 }
@@ -192,10 +192,89 @@ header {
 }
 
 /* =========================
+   medium screen 
+========================= */
+
+@media (min-width: 470px) and (max-width: 800px) {
+    main {
+        width: 90%;
+    }
+    
+    header {
+        width: 90%;
+        margin-top: 10px;
+    }
+    
+    .right-side h1 {
+        font-size: 25px;
+        margin-left: -10px;
+    }
+    
+    .login-btn {
+        width: 100%;
+        padding: 10px 25px;
+        border-radius: 25px;
+        font-size: 17px;
+        font-weight: 700;
+    }
+    
+    .signup-btn {
+        width: 100%;
+        padding: 10px 25px;
+        border-radius: 25px;
+        font-size: 17px;
+        font-weight: 700;
+    }
+    
+    .email-lcon span {
+        font-size: 170px;
+        color: rgb(12, 12, 85);
+    }
+    
+    .hero-content span {
+        font-size: medium;
+        font-weight: 700;
+        font-size: 15px;
+        color: green;
+        display: none;
+    }
+    
+    .hero-content h2 {
+        font-size: 25px;
+    }
+    
+    .hero-content p {
+        font-size: 12px;
+    }
+    
+    .user-email {
+        font-size: 8px;
+    }
+    
+    #verified-btn {
+        width: 100%;
+        padding: 18px 13px;
+        border-radius: 35px;
+        font-size: 17px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+    
+    .requet-section span {
+        font-size: 15px;
+    }
+    
+    .requet-section button {
+        font-size: 17px;
+    }
+    
+}
+
+/* =========================
    large screen 
 ========================= */
 
-@media (min-width: 500px) {
+@media (min-width: 800px) {
     main {
         width: 90%;
     }

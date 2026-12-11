@@ -1,4 +1,5 @@
-import { renderSignupPage, passwordVisibilityToggle} from './signup_UI.js';
+import { passwordVisibilityToggle } from '../../utils/auth_UI_helper.js';
+import { renderSignupPage } from './signup_UI.js';
 import { createAccount } from './create_account.js';
 import { googleSignIn } from "./googleSignin.js"
 export function signupInit() {

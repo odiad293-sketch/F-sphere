@@ -1,4 +1,3 @@
-
 import { reload, sendEmailVerification, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/12.18.0/firebase-auth.js';
 
 import {
@@ -9,7 +8,7 @@ import {
 
 import { auth, db } from '../firebase_config.js';
 import { handleSignupError } from "../../utils/authErrorHandler.js";
-import { lodingState } from './signup_UI.js';
+import { lodingState } from '../../utils/auth_UI_helper.js';
 import { displaySignupError, hideSignupError } from "../../utils/authErrorDisplayer.js"
 import { renderhtml } from "./email_verification_UI.js"
 

@@ -8,7 +8,7 @@ import {
 } from 'https://www.gstatic.com/firebasejs/12.18.0/firebase-firestore.js';
 
 import { auth, db } from '../firebase_config.js';
-import { lodingState } from './signup_UI.js';
+import { lodingState } from '../../utils/auth_UI_helper.js';
 import { handleSignupError } from "../../utils/authErrorHandler.js"
 import { hideSignupError } from "../../utils/authErrorDisplayer.js"
 

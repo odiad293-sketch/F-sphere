@@ -12,7 +12,7 @@ main {
     width: 100%;
 }
 
-#signup-form {
+#signin-form {
     display: flex;
     align-items: center;
     flex-direction: column;
@@ -22,7 +22,7 @@ main {
 
 }
 
-#signup-form input {
+#signin-form input {
     border: none;
     outline: none;
     border-radius: 5px;
@@ -34,7 +34,7 @@ main {
     width: 100%;
 }
 
-#signup-form input:focus {
+#signin-form input:focus {
     outline: none;
     box-shadow: 2px 1px 4px #1207b1;
 }

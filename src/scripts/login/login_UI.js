@@ -80,7 +80,7 @@ export function renderLoginPage() {
                         <input type="checkbox" id="remember-me" name="remember-me">
                         RememberME
                     </label>
-                    <a href="/forgot-password.html" class="forgot-password-link">
+                    <a href="./forgot_password.html" class="forgot-password-link">
                         Forgot Password?
                     </a>
                     

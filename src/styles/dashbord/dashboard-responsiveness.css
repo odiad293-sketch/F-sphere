@@ -1,13 +1,227 @@
-@media (768px <= width <= 899px) {
-     #left-sidebar {
+/* Phones */
+@media(width <=478px) {
+    .hero-content h1 {
+        font-size: clamp(8px, 5vw, 13px);
+    }
+
+     .btn-remover {
         display: none;
     }
 
-     .hero-container h1 {
-        font-size: 20px;
+    .hero-content p {
+        font-size: clamp(5px, 5vw, 10px);
     }
 
-    .hero-container p {
-        font-size: 13px;
+    #right-sidebar {
+        display: none;
+    }
+
+    #left-sidebar {
+        display: none;
+    }
+
+    .main-header {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .project-name-container p {
+        font-size: 1rem;
+        font-weight: bold;
+    }
+
+    .project-name-container span {
+        font-size: 0.7rem;
+    }
+
+    .hero-image-wrapper img {
+        width: 140px;
+        height: 120px;
+    }
+
+    .middle-section {
+        display: none;
+    }
+
+    .count {
+        position: absolute;
+        top: 22px;
+        right: 75px;
+    }
+
+    .search-icon {
+        display: flex;
+    }
+
+    .search-icon a {
+        background: none;
+        border: none;
+        font-weight: bolder;
+        position: relative;
+        transition: 0.2s ease;
+        text-decoration: none;
+        color: black;
+    }
+
+    .search-icon a:hover {
+        transform: scale(1.05);
+    }
+
+    .search-icon a:active {
+        transform: scale(0.95);
+    }
+
+    .hero-container {
+        height: 150px;
+    }
+}
+
+@media (400px < width <=600px) {
+    .hero-container {
+        height: 150px;
+    }
+
+    .main-header {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .project-name-container p {
+        font-size: 1.3rem;
+        font-weight: bold;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(15px, 5vw, 20px);
+    }
+
+    .project-name-container span {
+        font-size: 0.7rem;
+    }
+
+    .hero-image-wrapper img {
+        width: 140px;
+        height: 120px;
+    }
+
+    .btn-remover {
+        display: none;
+    }
+
+    #left-sidebar {
+        display: none;
+    }
+
+    #right-sidebar {
+        display: none;
+    }
+
+    .middle-section {
+        display: none;
+    }
+
+    .count {
+        position: absolute;
+        top: 22px;
+        right: 75px;
+    }
+
+    .search-icon {
+        display: flex;
+    }
+
+    .search-icon a {
+        background: none;
+        border: none;
+        font-weight: bolder;
+        position: relative;
+        transition: 0.2s ease;
+        text-decoration: none;
+        color: black;
+    }
+
+    .search-icon a:hover {
+        transform: scale(1.05);
+    }
+
+    .search-icon a:active {
+        transform: scale(0.95);
+    }
+}
+
+/* Small tablets */
+@media (600px < width < 768px) {
+    #left-sidebar {
+        display: none;
+    }
+
+    .post-option {
+        font-size: clamp(10px, 1vw, 15px);
+        width: 100px;
+        padding: 10px;
+    }
+
+    #right-sidebar {
+        display: none;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(20px, 5vw, 25px);
+    }
+
+    .hero-image-wrapper img {
+        width: 200px;
+        height: 180px;
+    }
+
+    .count {
+        position: absolute;
+        top: 22px;
+        right: 75px;
+    }
+
+
+}
+
+/* Tablets */
+@media (768px <=width < 900px) {
+    #left-sidebar {
+        display: none;
+    }
+
+    #right-sidebar {
+        display: none;
+    }
+
+    .count {
+        position: absolute;
+        top: 22px;
+        right: 75px;
+    }
+}
+
+/* Small laptops */
+@media (900px <=width < 1250px) {
+    #right-sidebar {
+        display: none;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(20px, 10vw, 25px);
+    }
+
+    .count {
+        position: absolute;
+        top: 22px;
+        right: 75px;
+    }
+
+}
+
+@media(width >=1251px) {
+    .count {
+        position: absolute;
+        top: 22px;
+        right: 75px;
     }
 }

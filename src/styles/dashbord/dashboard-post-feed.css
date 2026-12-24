@@ -120,9 +120,9 @@
 }
 
 .post-content p {
-    font-weight: 500;
     font-size: clamp(8px, 3vw, 15px)
 }
+
 
 .post-content img {
     width: 100%;

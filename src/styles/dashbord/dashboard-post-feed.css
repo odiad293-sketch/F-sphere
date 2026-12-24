@@ -46,13 +46,11 @@
 }
 
 .post-feed-search-options:hover {
-    transform: scale(0.95);
     background-color: #1207b1;
     color: white;
 }
 
 .post-feed-search-options:active {
-    transform: scale(1.05);
     background-color: rgb(240, 237, 237);
     color: black;
 }
@@ -123,6 +121,7 @@
 
 .post-content p {
     font-weight: 500;
+    font-size: clamp(8px, 3vw, 15px)
 }
 
 .post-content img {
@@ -146,6 +145,10 @@
     border: none;
     gap: 5px;
     padding-left: 10px;
+}
+
+.post-stats{
+    font-size: clamp(8px, 3vw, 15px)
 }
 
 .post-action-border {

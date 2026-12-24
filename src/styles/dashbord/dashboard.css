@@ -146,13 +146,11 @@
 }
 
 .post-option:hover {
-    transform: scale(0.95);
     background-color: #1207b1;
     color: white;
 }
 
 .post-option:active {
-    transform: scale(1.05);
     background-color: white;
     color: #1207b1;
 }

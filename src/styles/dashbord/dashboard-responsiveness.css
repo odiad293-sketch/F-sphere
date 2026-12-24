@@ -1,58 +1,85 @@
-/* Phones */
-@media(width <=478px) {
-    .hero-content h1 {
-        font-size: clamp(8px, 5vw, 13px);
-    }
+/* =========================================
+   SHARED RESPONSIVE STYLES
+   Apply across all screen sizes
+========================================= */
 
-     .btn-remover {
-        display: none;
-    }
+.count {
+    position: absolute;
+    top: 22px;
+    right: 75px;
+}
 
-    .hero-content p {
-        font-size: clamp(5px, 5vw, 10px);
-    }
+.option-wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
 
-    #right-sidebar {
-        display: none;
-    }
+.filter {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
 
-    #left-sidebar {
-        display: none;
-    }
+.post-feed-search-options {
+    display: flex;
+    flex-direction: row;
+    font-size: clamp(10px, 3vw, 17px);
+}
 
+/* Prevent individual options from shrinking */
+.post-option {
+    flex-shrink: 0;
+}
+
+
+/* =========================================
+   PHONES
+   0px - 600px
+========================================= */
+
+@media (width <=600px) {
+    
+    /*general main styles */
+    #main-feed {
+        margin-left: 5px;
+        margin-right: 0px;
+    }
+    
+    .post-content p {
+    font-weight: 500;
+    font-size: clamp(8px, 3vw, 15px)
+}
+
+    
+    /* Header */
+    
     .main-header {
         display: flex;
         justify-content: space-between;
     }
-
+    
     .project-name-container p {
         font-size: 1rem;
         font-weight: bold;
     }
-
+    
     .project-name-container span {
         font-size: 0.7rem;
     }
-
-    .hero-image-wrapper img {
-        width: 140px;
-        height: 120px;
-    }
-
+    
     .middle-section {
         display: none;
     }
-
-    .count {
-        position: absolute;
-        top: 22px;
-        right: 75px;
-    }
-
+    
     .search-icon {
         display: flex;
     }
-
+    
     .search-icon a {
         background: none;
         border: none;
@@ -62,166 +89,152 @@
         text-decoration: none;
         color: black;
     }
-
+    
     .search-icon a:hover {
         transform: scale(1.05);
     }
-
+    
     .search-icon a:active {
         transform: scale(0.95);
     }
-
+    
+    
+    /* Sidebars */
+    
+    #left-sidebar,
+    #right-sidebar {
+        display: none;
+    }
+    
+    
+    /* Hero section */
+    
     .hero-container {
         height: 150px;
     }
-}
-
-@media (400px < width <=600px) {
-    .hero-container {
-        height: 150px;
-    }
-
-    .main-header {
-        display: flex;
-        justify-content: space-between;
-    }
-
-    .project-name-container p {
-        font-size: 1.3rem;
-        font-weight: bold;
-    }
-
+    
     .hero-content h1 {
-        font-size: clamp(15px, 5vw, 20px);
+        font-size: clamp(15px, 5vw, 23px);
     }
-
-    .project-name-container span {
-        font-size: 0.7rem;
+    
+    .hero-content p {
+        font-size: clamp(10px, 3vw, 14px);
     }
-
+    
     .hero-image-wrapper img {
         width: 140px;
         height: 120px;
+        object-fit: cover;
     }
-
-    .btn-remover {
-        display: none;
-    }
-
-    #left-sidebar {
-        display: none;
-    }
-
-    #right-sidebar {
-        display: none;
-    }
-
-    .middle-section {
-        display: none;
-    }
-
-    .count {
-        position: absolute;
-        top: 22px;
-        right: 75px;
-    }
-
-    .search-icon {
+    
+    
+    /* Post options */
+    
+    .post-options {
         display: flex;
+        flex-direction: row;
+        width: 100%;
+        position: sticky;
+        top: 0;
+        z-index: 10;
     }
-
-    .search-icon a {
-        background: none;
-        border: none;
-        font-weight: bolder;
-        position: relative;
-        transition: 0.2s ease;
-        text-decoration: none;
-        color: black;
-    }
-
-    .search-icon a:hover {
-        transform: scale(1.05);
-    }
-
-    .search-icon a:active {
-        transform: scale(0.95);
-    }
+    
+    .btn-remover {}
 }
 
-/* Small tablets */
-@media (600px < width < 768px) {
-    #left-sidebar {
-        display: none;
-    }
 
-    .post-option {
-        font-size: clamp(10px, 1vw, 15px);
-        width: 100px;
-        padding: 10px;
-    }
+/* =========================================
+   SMALL TABLETS
+   601px - 899px
+========================================= */
 
+@media (600px < width < 900px) {
+    
+    /* Sidebars */
+    
+    #left-sidebar,
     #right-sidebar {
         display: none;
     }
-
+    
+    
+    /* Hero section */
+    
     .hero-content h1 {
-        font-size: clamp(20px, 5vw, 25px);
+        font-size: clamp(20px, 4vw, 25px);
     }
-
+    
     .hero-image-wrapper img {
         width: 200px;
         height: 180px;
+        object-fit: cover;
     }
-
-    .count {
-        position: absolute;
-        top: 22px;
-        right: 75px;
+    
+    
+    /* Post options */
+    
+    .post-option {
+        font-size: clamp(10px, 1.5vw, 15px);
+        width: 100px;
+        padding: 10px;
     }
-
-
+    
+    .option-wrapper {
+        justify-content: space-between;
+        width: 100%;
+    }
+    
 }
 
-/* Tablets */
-@media (768px <=width < 900px) {
-    #left-sidebar {
-        display: none;
-    }
 
-    #right-sidebar {
-        display: none;
-    }
+/* =========================================
+   SMALL LAPTOPS
+   900px - 1249px
+========================================= */
 
-    .count {
-        position: absolute;
-        top: 22px;
-        right: 75px;
-    }
-}
-
-/* Small laptops */
 @media (900px <=width < 1250px) {
+    
+    /* Keep left sidebar, hide right sidebar */
+    
     #right-sidebar {
         display: none;
     }
-
+    
+    /* Hero section */
+    
     .hero-content h1 {
-        font-size: clamp(20px, 10vw, 25px);
+        font-size: clamp(20px, 3vw, 25px);
     }
-
-    .count {
-        position: absolute;
-        top: 22px;
-        right: 75px;
+    
+    /* Post options */
+    
+    .option-wrapper {
+        justify-content: space-between;
+        width: 100%;
     }
-
+    
 }
 
-@media(width >=1251px) {
-    .count {
-        position: absolute;
-        top: 22px;
-        right: 75px;
+
+/* =========================================
+   DESKTOP
+   1250px AND ABOVE
+========================================= */
+
+@media (width >=1250px) {
+    
+    /* Both sidebars can be displayed */
+    
+    #left-sidebar,
+    #right-sidebar {
+        display: flex;
     }
+    
+    /* Post options */
+    
+    .option-wrapper {
+        justify-content: space-between;
+        width: 100%;
+    }
+    
 }

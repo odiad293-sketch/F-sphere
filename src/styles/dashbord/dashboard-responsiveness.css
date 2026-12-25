@@ -20,7 +20,7 @@
     overflow-y: hidden;
 }
 
-/* Post feed search options */
+/* Post feed filter options */
 .post-feed-search-options {
     display: flex;
     flex-direction: row;
@@ -170,10 +170,13 @@
     
     /* Hide logout and notification badge */
     #left-sidebar .nav-btn,
-    #left-sidebar .nav-container>div,
-    #left-sidebar .notification-badge {
+    #left-sidebar .nav-container>div {
         display: none;
     }
+    
+    #left-sidebar {
+    display: none;
+}
     
     /* Hero section */
     .hero-container {
@@ -278,8 +281,7 @@
     }
     
     /* Hide logout and notification badge */
-    #left-sidebar .nav-btn,
-    #left-sidebar .notification-badge {
+    #left-sidebar .nav-btn{
         display: none;
     }
     

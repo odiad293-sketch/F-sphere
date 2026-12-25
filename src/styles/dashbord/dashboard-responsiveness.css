@@ -175,8 +175,8 @@
     }
     
     #left-sidebar {
-    display: none;
-}
+        display: flex;
+    }
     
     /* Hero section */
     .hero-container {
@@ -215,6 +215,9 @@
 ========================================= */
 
 @media (min-width: 601px) and (max-width: 899px) {
+    #main-feed {
+        padding-bottom: 60px;
+    }
     
     /* Sidebars */
     #right-sidebar {
@@ -281,7 +284,7 @@
     }
     
     /* Hide logout and notification badge */
-    #left-sidebar .nav-btn{
+    #left-sidebar .nav-btn {
         display: none;
     }
     

@@ -3,20 +3,15 @@
    Apply across all screen sizes
 ========================================= */
 
+/* Count badge */
 .count {
     position: absolute;
     top: 22px;
     right: 75px;
 }
 
-.option-wrapper {
-    display: flex;
-    flex-direction: row;
-    gap: 10px;
-    overflow-x: auto;
-    overflow-y: hidden;
-}
-
+/* Option wrappers */
+.option-wrapper,
 .filter {
     display: flex;
     flex-direction: row;
@@ -25,6 +20,7 @@
     overflow-y: hidden;
 }
 
+/* Post feed search options */
 .post-feed-search-options {
     display: flex;
     flex-direction: row;
@@ -42,22 +38,32 @@
    0px - 600px
 ========================================= */
 
-@media (width <=600px) {
+@media (max-width: 600px) {
     
-    /*general main styles */
+    /* Dashboard layout */
+    #dashbord-layout {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+    
     #main-feed {
         margin-left: 5px;
-        margin-right: 0px;
+        margin-right: 0;
+        padding-bottom: 60px;
+    }
+    
+    /* Posts */
+    .post {
+        margin: 0 5px;
+        padding: 5px;
     }
     
     .post-content p {
-    font-weight: 500;
-    font-size: clamp(8px, 3vw, 15px)
-}
-
+        font-size: clamp(8px, 5vw, 15px);
+    }
     
     /* Header */
-    
     .main-header {
         display: flex;
         justify-content: space-between;
@@ -81,13 +87,13 @@
     }
     
     .search-icon a {
+        position: relative;
         background: none;
         border: none;
-        font-weight: bolder;
-        position: relative;
-        transition: 0.2s ease;
-        text-decoration: none;
         color: black;
+        font-weight: bolder;
+        text-decoration: none;
+        transition: 0.2s ease;
     }
     
     .search-icon a:hover {
@@ -98,17 +104,78 @@
         transform: scale(0.95);
     }
     
-    
     /* Sidebars */
-    
-    #left-sidebar,
     #right-sidebar {
         display: none;
     }
     
+    /* Mobile bottom navigation */
+    #left-sidebar {
+        position: fixed;
+        bottom: 0;
+        top: auto;
+        width: 100%;
+        height: 65px;
+        z-index: 3000;
+        background: white;
+        margin: 0 auto;
+        padding-top: 30px;
+    }
+    
+    #left-sidebar .community {
+        display: none;
+    }
+    
+    /* Navigation container */
+    #left-sidebar .nav-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+    }
+    
+    /* Navigation links container */
+    #left-sidebar .nav-container nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        width: 100%;
+    }
+    
+    /* Individual navigation items */
+    #left-sidebar .nav-container nav>div {
+        display: flex;
+        flex: 1;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    /* Navigation link appearance */
+    #left-sidebar .nav-link {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-size: 8px;
+        text-decoration: none;
+    }
+    
+    /* Navigation icons */
+    #left-sidebar .nav-link .material-symbols-outlined {
+        font-size: 23px;
+    }
+    
+    /* Hide logout and notification badge */
+    #left-sidebar .nav-btn,
+    #left-sidebar .nav-container>div,
+    #left-sidebar .notification-badge {
+        display: none;
+    }
     
     /* Hero section */
-    
     .hero-container {
         height: 150px;
     }
@@ -127,19 +194,15 @@
         object-fit: cover;
     }
     
-    
     /* Post options */
-    
     .post-options {
         display: flex;
         flex-direction: row;
-        width: 100%;
         position: sticky;
         top: 0;
         z-index: 10;
+        width: 100%;
     }
-    
-    .btn-remover {}
 }
 
 
@@ -148,18 +211,79 @@
    601px - 899px
 ========================================= */
 
-@media (600px < width < 900px) {
+@media (min-width: 601px) and (max-width: 899px) {
     
     /* Sidebars */
-    
-    #left-sidebar,
     #right-sidebar {
         display: none;
     }
     
+    /* Tablet bottom navigation */
+    #left-sidebar {
+        position: fixed;
+        bottom: 0;
+        top: auto;
+        width: 100%;
+        height: 65px;
+        z-index: 3000;
+        background: white;
+        margin: 0 auto;
+        padding-top: 40px;
+    }
+    
+    #left-sidebar .community {
+        display: none;
+    }
+    
+    /* Navigation container */
+    #left-sidebar .nav-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+    }
+    
+    /* Navigation links container */
+    #left-sidebar .nav-container nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        width: 100%;
+    }
+    
+    /* Individual navigation items */
+    #left-sidebar .nav-container nav>div {
+        display: flex;
+        flex: 1;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    /* Navigation link appearance */
+    #left-sidebar .nav-link {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-size: 15px;
+        text-decoration: none;
+    }
+    
+    /* Navigation icons */
+    #left-sidebar .nav-link .material-symbols-outlined {
+        font-size: 23px;
+    }
+    
+    /* Hide logout and notification badge */
+    #left-sidebar .nav-btn,
+    #left-sidebar .notification-badge {
+        display: none;
+    }
     
     /* Hero section */
-    
     .hero-content h1 {
         font-size: clamp(20px, 4vw, 25px);
     }
@@ -170,9 +294,7 @@
         object-fit: cover;
     }
     
-    
     /* Post options */
-    
     .post-option {
         font-size: clamp(10px, 1.5vw, 15px);
         width: 100px;
@@ -180,10 +302,9 @@
     }
     
     .option-wrapper {
-        justify-content: space-between;
+        justify-content: space-around;
         width: 100%;
     }
-    
 }
 
 
@@ -192,27 +313,23 @@
    900px - 1249px
 ========================================= */
 
-@media (900px <=width < 1250px) {
+@media (min-width: 900px) and (max-width: 1249px) {
     
     /* Keep left sidebar, hide right sidebar */
-    
     #right-sidebar {
         display: none;
     }
     
     /* Hero section */
-    
     .hero-content h1 {
         font-size: clamp(20px, 3vw, 25px);
     }
     
     /* Post options */
-    
     .option-wrapper {
-        justify-content: space-between;
+        justify-content: space-around;
         width: 100%;
     }
-    
 }
 
 
@@ -221,20 +338,23 @@
    1250px AND ABOVE
 ========================================= */
 
-@media (width >=1250px) {
+@media (min-width: 1250px) {
     
-    /* Both sidebars can be displayed */
-    
+    /* Display both sidebars */
     #left-sidebar,
     #right-sidebar {
         display: flex;
     }
     
     /* Post options */
-    
     .option-wrapper {
-        justify-content: space-between;
+        justify-content: space-around;
         width: 100%;
     }
     
+    .post-feed-container {
+        height: 100vh;
+        overflow-y: scroll;
+        overflow-x: hidden;
+    }
 }

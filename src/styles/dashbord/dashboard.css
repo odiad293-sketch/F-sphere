@@ -142,7 +142,6 @@
     border-radius: 10px;
     font-size: 13px;
     transition: 0.2s ease;
-    box-shadow: 2px 2px 4px rgb(199, 195, 195);
 }
 
 .post-option:hover {

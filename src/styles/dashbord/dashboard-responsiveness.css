@@ -208,6 +208,17 @@
     }
 }
 
+.option-wrapper {
+    /* Hide scrollbar */
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+/* Chrome, Safari and other WebKit browsers */
+.option-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
 
 /* =========================================
    SMALL TABLETS

@@ -17,30 +17,30 @@ let isigning = false;
 
 export const googleSignIn = async () => {
     if (isigning) return
-
+    
     isigning = true
     lodingState(true)
-
+    
     hideSignupError();
-
+    
     try {
         const provider = new GoogleAuthProvider();
-
+        
         provider.setCustomParameters({
             prompt: "select_account"
         });
-
+        
         const result = await signInWithPopup(auth, provider);
-
+        
         authUserCreated = true;
-
+        
         // The signed-in user info.
         const user = result.user;
-
+        
         const userRef = doc(db, "users", user.uid);
-
+        
         const userSnap = await getDoc(userRef);
-
+        
         if (!userSnap.exists()) {
             await setDoc(userRef, {
                 fullName: user.displayName,
@@ -50,14 +50,17 @@ export const googleSignIn = async () => {
                 emailVerified: user.emailVerified
             });
         }
-
-
+        // redirect to the dashboard page 
+        
+        window.location.href = "./src/pages/dashboard.html"
+        
+        
     } catch (error) {
         // Handle Errors here.
-    handleSignupError(error, authUserCreated);
+        handleSignupError(error, authUserCreated);
     } finally {
         isigning = false;
         lodingState(false);
     }
-
+    
 }

@@ -18,17 +18,17 @@ let isigning = false;
 
 // Create a new account
 export const createAccount = async () => {
-
+    
     if (isigning) return;
-
+    
     const fistName = document.getElementById('first-name').value.trim();
     const email = document.getElementById('email').value.trim();
     const password = document.getElementById('password').value;
     const lastName = document.getElementById("last-name").value.trim();
     const confirmPassword = document.getElementById('confirm-password').value;
-
+    
     hideSignupError();
-
+    
     // Validate name
     if (fistName === "" || lastName === "") {
         displaySignupError(
@@ -37,7 +37,7 @@ export const createAccount = async () => {
         );
         return;
     }
-
+    
     // Validate passwords
     if (password !== confirmPassword) {
         displaySignupError(
@@ -46,61 +46,61 @@ export const createAccount = async () => {
         );
         return;
     }
-
+    
     isigning = true;
     lodingState(true);
-
+    
     let authUserCreated = false;
-
+    
     const actionCodeSettings = {
         url: "http://127.0.0.1:5500/src/pages/email_verification.html",
         handleCodeInApp: false
     };
-
+    
     try {
-
+        
         // Create Firebase authentication account
         const userCredential = await createUserWithEmailAndPassword(
             auth,
             email,
             password
         );
-
+        
         authUserCreated = true;
-
+        
         const user = userCredential.user;
-
+        
         // Create the user's Firestore profile
         const userRef = doc(db, 'users', user.uid);
-
+        
         await setDoc(userRef, {
             email: user.email,
             firstName: fistName,
             lastName: lastName,
             createdAt: serverTimestamp(),
             emailVerified: user.emailVerified
-
-        });
-
-        await sendEmailVerification(user, actionCodeSettings);
-
-        // Further success handling can be added here
-                if (user.emailVerified) {
-                    //  allow access to the dashboard.
-
-
-                } else {
-                    // redirect to the verification page
-                    window.location.href = "./src/pages/email_verification.html";
-                }
             
-
-
+        });
+        
+        await sendEmailVerification(user, actionCodeSettings);
+        
+        // Further success handling can be added here
+        if (user.emailVerified) {
+            //  allow access to the dashboard.
+            window.location.href = "./src/pages/dashboard.html"
+            
+        } else {
+            // redirect to the verification page
+            window.location.href = "./src/pages/email_verification.html";
+        }
+        
+        
+        
     } catch (error) {
         handleSignupError(error, authUserCreated)
     } finally {
         isigning = false;
         lodingState(false);
-
+        
     }
 };

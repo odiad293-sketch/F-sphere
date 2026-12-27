@@ -87,6 +87,7 @@ async function emailVerification() {
                     });
                     console.log("email verified")
                     // Redirect to dashboard here.
+                    window.location.href="./src/pages/dashboard.html"
 
                 } catch (error) {
                     handleSignupError(error);

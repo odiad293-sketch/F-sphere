@@ -44,6 +44,8 @@ export async function loginOperator() {
       password
     )
     
+    window.location.href = "./dashboard.html"
+    
   } catch (error) {
     
     handleLoginError(error)

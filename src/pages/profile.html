@@ -4,23 +4,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    
-    <title>F-Sphere | Dashboard</title>
+
+    <title>F-Sphere | profile</title>
     <link rel="icon" type="image/png" href="../images/logo.png">
     <!-- Google Font: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    
+
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    
+
     <!-- Google Material Symbols -->
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
-    
+
     <!-- css-styles -->
     <link rel="stylesheet" href="../styles/dashbord/header.css">
     <link rel="stylesheet" href="../styles/dashbord/right-sidebar.css">
     <link rel="stylesheet" href="../styles/dashbord/left-sidebar.css">
     <link rel="stylesheet" href="../styles/profile/profile-global.css">
+    <link rel="stylesheet" href="../styles/profile/profile.css">
+    <link rel="stylesheet" href="../styles/variables.css">
+    <link rel="stylesheet" href="../styles/dashbord/dashboard-post-feed.css">
+    <link rel="stylesheet" href="../styles/profile/about.css">
+    <link rel="stylesheet" href="../styles/dashbord/profile-responsiveness.css">
     <link rel="stylesheet" href="../styles/dashbord/dashboard-responsiveness.css">
 </head>
 
@@ -30,13 +35,13 @@
             <div class="logo">
                 <img src="../images/logo.png" alt="logo">
             </div>
-            
+
             <div class="project-name-container">
                 <p><strong>F-Sphere</strong></p>
                 <span>The Frontend Developers' Space</span>
             </div>
         </div>
-        
+
         <div class="middle-section">
             <div class="search-bar">
                 <span class="material-symbols-outlined">
@@ -48,7 +53,7 @@
                 </form>
             </div>
         </div>
-        
+
         <div class="right-section">
             <nav>
                 <div class="search-icon">
@@ -58,7 +63,7 @@
                         </span>
                     </a>
                 </div>
-                
+
                 <div class="notification">
                     <a href="#">
                         <span class="material-symbols-outlined notification-icon">
@@ -67,15 +72,15 @@
                     </a>
                     <span class="count">3</span>
                 </div>
-                
+
                 <a href="#" class="profile">
                     <img class="profile-pic" src="../images/user.jpg" alt="profile-image">
                 </a>
-                
+
             </nav>
         </div>
     </header>
-    
+
     <div id="profile-layout">
         <aside id="left-sidebar">
             <div class="nav-container">
@@ -88,7 +93,7 @@
                             Home
                         </a>
                     </div>
-                    
+
                     <div>
                         <a href="#" class="nav-link">
                             <span class="material-symbols-outlined">
@@ -97,7 +102,7 @@
                             Explore
                         </a>
                     </div>
-                    
+
                     <div>
                         <a href="#" class="nav-link">
                             <span class="material-symbols-outlined">
@@ -106,7 +111,7 @@
                             Community
                         </a>
                     </div>
-                    
+
                     <div>
                         <a href="#" class="nav-link">
                             <span class="material-symbols-outlined">
@@ -115,7 +120,7 @@
                             Profile
                         </a>
                     </div>
-                    
+
                     <div>
                         <a href="#" class="nav-link">
                             <span class="material-symbols-outlined">
@@ -124,10 +129,10 @@
                             Settings
                         </a>
                     </div>
-                    
-                    
+
+
                 </nav>
-                
+
                 <div>
                     <button class="nav-btn">
                         <span class="material-symbols-outlined">
@@ -137,7 +142,7 @@
                     </button>
                 </div>
             </div>
-            
+
             <div class="community">
                 <div class="community-container">
                     <span class="material-symbols-outlined">
@@ -146,23 +151,24 @@
                     <h1>Grow Together</h1>
                     <p>Join a community or create your own!</p>
                 </div>
-                
+
                 <div class="community-btn-container">
                     <button class="community-btn">Join Community</button>
                     <button class="community-btn">Create Community</button>
                 </div>
             </div>
         </aside>
-        
+
         <main id="profile-main">
-            
+
             <!-- 1. Profile Overview -->
             <section class="profile-overview">
-                
+
                 <!-- Cover Image -->
                 <div class="profile-cover">
-                    <img src="../images/profile-cover.jpg" alt="Profile cover image">
-                    
+                    <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=900"
+                        alt="Profile cover image" width="400px">
+
                     <button class="edit-cover-btn" type="button">
                         <span class="material-symbols-outlined">
                             photo_camera
@@ -170,449 +176,272 @@
                         Edit Cover
                     </button>
                 </div>
-                
+
                 <!-- Profile Information -->
                 <div class="profile-info">
-                    
+
                     <div class="profile-identity">
-                        
+
                         <div class="profile-avatar-wrapper">
-                            <img src="../images/user.jpg" alt="Your profile picture" class="profile-avatar">
-                            
+                            <img src="../images/user.jpg" alt="Your profile picture" class="profile-avatar"
+                                width="50px">
+
                             <button class="change-avatar-btn" type="button" aria-label="Change profile picture">
                                 <span class="material-symbols-outlined">
                                     photo_camera
                                 </span>
                             </button>
                         </div>
-                        
+
                         <div class="profile-name-container">
                             <h1>
                                 Destiny
-                                <span class="material-symbols-outlined verified-icon">
-                                    verified
-                                </span>
                             </h1>
-                            
+
                             <p>@destiny</p>
                         </div>
-                        
+
                         <button class="edit-profile-btn" type="button">
                             <span class="material-symbols-outlined">
                                 settings
                             </span>
                             Edit Profile
                         </button>
-                        
+
                     </div>
-                    
+
                     <p class="profile-tagline">
                         Frontend Developer | Learner | Builder
                     </p>
-                    
+
                     <!-- Profile Statistics -->
                     <div class="profile-stats">
-                        
+
                         <div class="stat-item">
                             <strong>24</strong>
                             <span>Posts</span>
                         </div>
-                        
+
                         <div class="stat-item">
                             <strong>186</strong>
                             <span>Following</span>
                         </div>
-                        
+
                         <div class="stat-item">
                             <strong>312</strong>
                             <span>Followers</span>
                         </div>
-                        
+
                     </div>
-                    
+
                 </div>
-                
+
             </section>
-            
-            
+
+
             <!-- 2. About Section -->
             <section class="profile-about">
-                
+
                 <h2>
                     <span class="material-symbols-outlined">
                         info
                     </span>
                     About Me
                 </h2>
-                
+
                 <p>
                     Just a frontend developer on a journey to build
                     cool things with code. 🚀
                 </p>
-                
+
                 <div class="profile-meta">
-                    
+
                     <span>
                         <span class="material-symbols-outlined">
                             location_on
                         </span>
                         Nigeria
                     </span>
-                    
+
                     <span>
                         <span class="material-symbols-outlined">
                             calendar_month
                         </span>
                         Joined Dec 2026
                     </span>
-                    
+
                 </div>
-                
+
             </section>
-            
-            
+
+
             <!-- 3. Profile Content Navigation -->
             <nav class="profile-tabs" aria-label="Profile content">
-                
+
                 <button class="profile-tab active" type="button">
                     Posts
                 </button>
-                
+
                 <button class="profile-tab" type="button">
                     Code Snippets
                 </button>
-                
+
                 <button class="profile-tab" type="button">
                     Liked
                 </button>
-                
+
                 <button class="profile-tab" type="button">
                     Activity
                 </button>
-                
+
             </nav>
-            
-            
+
+
             <!-- 4. Profile Posts -->
-            <section class="profile-feed" aria-label="Your posts">
-                
+            <section class="post-feed-container">
                 <!-- Post 1 -->
-                <article class="profile-post">
-                    
-                    <button class="post-open-btn" type="button" aria-label="Open post: My first React component">
-                    
-                        <header class="profile-post-header">
-                            
-                            <img src="../images/user.jpg" alt="Your profile picture">
-                            
-                            <div class="post-user-info">
-                                <h3>
-                                    Destiny
-                                    <span class="material-symbols-outlined verified-icon">
-                                        verified
-                                    </span>
-                                </h3>
-                                <time datetime="2026-12-28">2h ago · Public</time>
-                            </div>
-                            
-                            <span class="material-symbols-outlined post-more">
-                                more_horiz
-                            </span>
-                            
-                        </header>
-                        
-                        <div class="profile-post-content">
-                            
-                            <p>
-                                Just finished building my first React component!
-                                Understanding reusable components has made
-                                development much more interesting. 🚀
-                            </p>
-                            
-                            <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=900" alt="React development workspace">
-                            
+                <article class="post">
+                    <header class="post-hearder">
+                        <button class="profile-image">
+                            <img src="https://i.pravatar.cc/100?img=12" alt="Alex profile picture" width="50"
+                                height="50">
+                        </button>
+                        <div class="user-info">
+                            <p class="user-name">FrontendKing</p>
+                            <p><time class="post-time" datetime="2026-12-20T16:05">2h ago <span>&middot;</span> <span
+                                        class="material-symbols-outlined time-icon">public</span></time></p>
                         </div>
-                        
-                    </button>
-                    
-                    <div class="profile-post-actions">
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">thumb_up</span>
-                            48
-                        </button>
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">chat_bubble</span>
-                            12
-                        </button>
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">share</span>
-                            Share
-                        </button>
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">bookmark</span>
-                            Save
-                        </button>
-                        
+                        <button class="more-action">...</button>
+                    </header>
+                    <div class="post-content">
+                        <p>Just finished building my first React component! Finally understanding how reusable
+                            components make development easier.</p>
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=900"
+                            alt="Code displayed on a computer screen" width="400">
                     </div>
-                    
+                    <div class="post-actions">
+                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
+                        <button class="post-action post-action-border"><span
+                                class="material-symbols-outlined">chat_bubble</span></button>
+                        <button class="post-action post-action-border"><span
+                                class="material-symbols-outlined">share</span> Share</button>
+                    </div>
+                    <footer class="post-footer">
+                        <div class="post-stats">
+                            <p>12 Likes . 4 Comments . 2 Shares</p>
+                        </div>
+                    </footer>
                 </article>
-                
-                
+
                 <!-- Post 2 -->
-                <article class="profile-post">
-                    
-                    <button class="post-open-btn" type="button" aria-label="Open post: Learning CSS Grid">
-                    
-                        <header class="profile-post-header">
-                            
-                            <img src="../images/user.jpg" alt="Your profile picture">
-                            
-                            <div class="post-user-info">
-                                <h3>Destiny</h3>
-                                <time datetime="2026-12-26">2 days ago · Public</time>
-                            </div>
-                            
-                            <span class="material-symbols-outlined post-more">
-                                more_horiz
-                            </span>
-                            
-                        </header>
-                        
-                        <div class="profile-post-content">
-                            
-                            <p>
-                                Been spending time improving my CSS Grid
-                                knowledge. Understanding layouts is becoming
-                                easier with practice.
-                            </p>
-                            
-                            <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=900" alt="Developer working on a laptop">
-                            
+                <article class="post">
+                    <header class="post-hearder">
+                        <button class="profile-image">
+                            <img src="https://i.pravatar.cc/100?img=47" alt="Sarah profile picture" width="50"
+                                height="50">
+                        </button>
+                        <div class="user-info">
+                            <p class="user-name">SarahCodes</p>
+                            <p><time class="post-time" datetime="2026-12-20T14:30">3h ago <span>&middot;</span> <span
+                                        class="material-symbols-outlined time-icon">public</span></time></p>
                         </div>
-                        
-                    </button>
-                    
-                    <div class="profile-post-actions">
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">thumb_up</span>
-                            32
-                        </button>
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">chat_bubble</span>
-                            8
-                        </button>
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">share</span>
-                            Share
-                        </button>
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">bookmark</span>
-                            Save
-                        </button>
-                        
+                        <button class="more-action">...</button>
+                    </header>
+                    <div class="post-content">
+                        <p>Spent today improving my CSS Grid skills. It's amazing how much easier complex layouts become
+                            once you understand the fundamentals.</p>
+                        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=900"
+                            alt="Developer workspace with laptop" width="400">
                     </div>
-                    
+                    <div class="post-actions">
+                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
+                        <button class="post-action post-action-border"><span
+                                class="material-symbols-outlined">chat_bubble</span></button>
+                        <button class="post-action post-action-border"><span
+                                class="material-symbols-outlined">share</span> Share</button>
+                    </div>
+                    <footer class="post-footer">
+                        <div class="post-stats">
+                            <p>28 Likes . 9 Comments . 3 Shares</p>
+                        </div>
+                    </footer>
                 </article>
-                
-                
+
                 <!-- Post 3 -->
-                <article class="profile-post">
-                    
-                    <button class="post-open-btn" type="button" aria-label="Open post: Working with Firebase">
-                    
-                        <header class="profile-post-header">
-                            
-                            <img src="../images/user.jpg" alt="Your profile picture">
-                            
-                            <div class="post-user-info">
-                                <h3>Destiny</h3>
-                                <time datetime="2026-12-24">4 days ago · Public</time>
-                            </div>
-                            
-                            <span class="material-symbols-outlined post-more">
-                                more_horiz
-                            </span>
-                            
-                        </header>
-                        
-                        <div class="profile-post-content">
-                            
-                            <p>
-                                Authentication was one of my biggest learning
-                                experiences. Finally getting my Firebase
-                                authentication flow working feels great!
-                            </p>
-                            
-                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900" alt="Programming code on a computer">
-                            
+                <article class="post">
+                    <header class="post-hearder">
+                        <button class="profile-image">
+                            <img src="https://i.pravatar.cc/100?img=33" alt="David profile picture" width="50"
+                                height="50">
+                        </button>
+                        <div class="user-info">
+                            <p class="user-name">DavidBuilds</p>
+                            <p><time class="post-time" datetime="2026-12-20T12:15">5h ago <span>&middot;</span> <span
+                                        class="material-symbols-outlined time-icon">public</span></time></p>
                         </div>
-                        
-                    </button>
-                    
-                    <div class="profile-post-actions">
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">thumb_up</span>
-                            56
-                        </button>
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">chat_bubble</span>
-                            15
-                        </button>
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">share</span>
-                            Share
-                        </button>
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">bookmark</span>
-                            Save
-                        </button>
-                        
+                        <button class="more-action">...</button>
+                    </header>
+                    <div class="post-content">
+                        <p>Finally connected my frontend application to Firebase Authentication. Understanding
+                            authentication flows has been a challenging but rewarding experience!</p>
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900"
+                            alt="Programming code on a monitor" width="400">
                     </div>
-                    
+                    <div class="post-actions">
+                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
+                        <button class="post-action post-action-border"><span
+                                class="material-symbols-outlined">chat_bubble</span></button>
+                        <button class="post-action post-action-border"><span
+                                class="material-symbols-outlined">share</span> Share</button>
+                    </div>
+                    <footer class="post-footer">
+                        <div class="post-stats">
+                            <p>35 Likes . 11 Comments . 5 Shares</p>
+                        </div>
+                    </footer>
                 </article>
-                
-                
+
                 <!-- Post 4 -->
-                <article class="profile-post">
-                    
-                    <button class="post-open-btn" type="button" aria-label="Open post: Responsive design">
-                    
-                        <header class="profile-post-header">
-                            
-                            <img src="../images/user.jpg" alt="Your profile picture">
-                            
-                            <div class="post-user-info">
-                                <h3>Destiny</h3>
-                                <time datetime="2026-12-22">6 days ago · Public</time>
-                            </div>
-                            
-                            <span class="material-symbols-outlined post-more">
-                                more_horiz
-                            </span>
-                            
-                        </header>
-                        
-                        <div class="profile-post-content">
-                            
-                            <p>
-                                Responsive design is more than making a website
-                                fit a smaller screen. It's about creating
-                                experiences that work across devices.
-                            </p>
-                            
-                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900" alt="Web development workspace">
-                            
+                <article class="post">
+                    <header class="post-hearder">
+                        <button class="profile-image">
+                            <img src="https://i.pravatar.cc/100?img=5" alt="Michael profile picture" width="50"
+                                height="50">
+                        </button>
+                        <div class="user-info">
+                            <p class="user-name">MichaelDev</p>
+                            <p><time class="post-time" datetime="2026-12-20T10:00">7h ago <span>&middot;</span> <span
+                                        class="material-symbols-outlined time-icon">public</span></time></p>
                         </div>
-                        
-                    </button>
-                    
-                    <div class="profile-post-actions">
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">thumb_up</span>
-                            41
-                        </button>
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">chat_bubble</span>
-                            9
-                        </button>
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">share</span>
-                            Share
-                        </button>
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">bookmark</span>
-                            Save
-                        </button>
-                        
+                        <button class="more-action">...</button>
+                    </header>
+                    <div class="post-content">
+                        <p>Today I learned why semantic HTML matters. Using the right elements makes websites more
+                            accessible and easier to maintain. Small details, big difference!</p>
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900"
+                            alt="Person working on a laptop" width="400">
                     </div>
-                    
-                </article>
-                
-                
-                <!-- Post 5 -->
-                <article class="profile-post">
-                    
-                    <button class="post-open-btn" type="button" aria-label="Open post: Building F-Sphere">
-                    
-                        <header class="profile-post-header">
-                            
-                            <img src="../images/user.jpg" alt="Your profile picture">
-                            
-                            <div class="post-user-info">
-                                <h3>Destiny</h3>
-                                <time datetime="2026-12-20">8 days ago · Public</time>
-                            </div>
-                            
-                            <span class="material-symbols-outlined post-more">
-                                more_horiz
-                            </span>
-                            
-                        </header>
-                        
-                        <div class="profile-post-content">
-                            
-                            <p>
-                                Building F-Sphere has taught me a lot about
-                                frontend development, problem-solving and
-                                turning ideas into real projects. More progress
-                                ahead! 💙
-                            </p>
-                            
-                            <img src="../images/logo.png" alt="F-Sphere application logo" class="post-project-image">
-                            
+                    <div class="post-actions">
+                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
+                        <button class="post-action post-action-border"><span
+                                class="material-symbols-outlined">chat_bubble</span></button>
+                        <button class="post-action post-action-border"><span
+                                class="material-symbols-outlined">share</span> Share</button>
+                    </div>
+                    <footer class="post-footer">
+                        <div class="post-stats">
+                            <p>19 Likes . 6 Comments . 1 Share</p>
                         </div>
-                        
-                    </button>
-                    
-                    <div class="profile-post-actions">
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">thumb_up</span>
-                            67
-                        </button>
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">chat_bubble</span>
-                            21
-                        </button>
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">share</span>
-                            Share
-                        </button>
-                        
-                        <button type="button">
-                            <span class="material-symbols-outlined">bookmark</span>
-                            Save
-                        </button>
-                        
-                    </div>
-                    
+                    </footer>
                 </article>
-                
+
             </section>
-            
+
         </main>
-        
-        
+
+
         <aside id="right-sidebar">
-            
+
             <!-- Trending Discussions -->
             <section class="sidebar-section trending-section">
                 <header class="sidebar-heading">
@@ -621,7 +450,7 @@
                         <span class="material-symbols-outlined">more_horiz</span>
                     </button>
                 </header>
-                
+
                 <ul class="trending-list">
                     <li>
                         <a href="#" class="trending-item">
@@ -629,21 +458,21 @@
                             <span class="trending-meta">128 posts today</span>
                         </a>
                     </li>
-                    
+
                     <li>
                         <a href="#" class="trending-item">
                             <span class="trending-hashtag">#JavaScript</span>
                             <span class="trending-meta">96 posts today</span>
                         </a>
                     </li>
-                    
+
                     <li>
                         <a href="#" class="trending-item">
                             <span class="trending-hashtag">#CSS</span>
                             <span class="trending-meta">74 posts today</span>
                         </a>
                     </li>
-                    
+
                     <li>
                         <a href="#" class="trending-item">
                             <span class="trending-hashtag">#WebDevelopment</span>
@@ -651,11 +480,11 @@
                         </a>
                     </li>
                 </ul>
-                
+
                 <a href="#" class="sidebar-view-more">Explore trending</a>
             </section>
-            
-            
+
+
             <!-- Suggested Developers -->
             <section class="sidebar-section suggested-section">
                 <header class="sidebar-heading">
@@ -664,13 +493,13 @@
                         <span class="material-symbols-outlined">more_horiz</span>
                     </button>
                 </header>
-                
+
                 <ul class="suggested-list">
-                    
+
                     <li class="suggested-user">
                         <a href="#" class="suggested">
                             <img src="https://i.pravatar.cc/100?img=47" alt="Sarah Williams" width="42" height="42">
-                            
+
                             <div class="suggested-user-info">
                                 <h3>Sarah Williams</h3>
                                 <p>Frontend Developer</p>
@@ -680,29 +509,29 @@
                             <span class="material-symbols-outlined">person_add</span>
                         </button>
                     </li>
-                    
+
                     <li class="suggested-user">
-                        
+
                         <a href="#" class="suggested">
                             <img src="https://i.pravatar.cc/100?img=12" alt="Alex Morgan" width="42" height="42">
-                            
+
                             <div class="suggested-user-info">
                                 <h3>Alex Morgan</h3>
                                 <p>React Developer</p>
                             </div>
-                            
-                            
+
+
                         </a>
                         <button class="follow-btn" aria-label="Follow Alex Morgan">
                             <span class="material-symbols-outlined">person_add</span>
                         </button>
                     </li>
-                    
+
                     <li class="suggested-user">
-                        
+
                         <a href="#" class="suggested">
                             <img src="https://i.pravatar.cc/100?img=33" alt="David James" width="42" height="42">
-                            
+
                             <div class="suggested-user-info">
                                 <h3>David James</h3>
                                 <p>Backend Developer</p>
@@ -712,13 +541,13 @@
                             <span class="material-symbols-outlined">person_add</span>
                         </button>
                     </li>
-                    
+
                 </ul>
-                
+
                 <a href="#" class="sidebar-view-more">See all developers</a>
             </section>
-            
-            
+
+
             <!-- Recommended Communities -->
             <section class="sidebar-section communities-section">
                 <header class="sidebar-heading">
@@ -727,54 +556,54 @@
                         <span class="material-symbols-outlined">more_horiz</span>
                     </button>
                 </header>
-                
+
                 <ul class="community-list">
-                    
+
                     <li class="community-item">
                         <a href="#" class="trending-community">
                             <span class="material-symbols-outlined community-icon">
                                 code
                             </span>
-                            
+
                             <div class="community-info">
                                 <h3>Frontend Developers</h3>
                                 <p>2.4k members</p>
                             </div>
                         </a>
                     </li>
-                    
+
                     <li class="community-item">
                         <a href="#" class="trending-community">
                             <span class="material-symbols-outlined community-icon">
                                 terminal
                             </span>
-                            
+
                             <div class="community-info">
                                 <h3>JavaScript Hub</h3>
                                 <p>1.8k members</p>
                             </div>
                         </a>
                     </li>
-                    
+
                     <li class="community-item">
                         <a href="#" class="trending-community">
                             <span class="material-symbols-outlined community-icon">
                                 data_object
                             </span>
-                            
+
                             <div class="community-info">
                                 <h3>React Developers</h3>
                                 <p>950 members</p>
                             </div>
                         </a>
                     </li>
-                    
+
                 </ul>
-                
+
                 <a href="#" class="sidebar-view-more">Discover communities</a>
             </section>
-            
-            
+
+
             <!-- Sidebar Footer -->
             <footer class="sidebar-footer">
                 <nav aria-label="Footer navigation">
@@ -783,13 +612,13 @@
                     <a href="#">Terms</a>
                     <a href="#">Help</a>
                 </nav>
-                
+
                 <p>&copy; 2026 F-Sphere</p>
             </footer>
-            
+
         </aside>
     </div>
-    
+
 </body>
 
 </html>

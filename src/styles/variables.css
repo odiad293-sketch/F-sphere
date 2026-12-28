@@ -1,0 +1,47 @@
+:root {
+    /* Brand */
+    --primary-color: #1207b1;
+    --primary-hover: #0e0590;
+    --primary-light: #e8e7ff;
+
+    /* Backgrounds */
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8fafc;
+    --bg-tertiary: #f1f5f9;
+    --bg-blur: #f1f5f9ee;
+
+    /* Text */
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --text-muted: #94a3b8;
+    --text-white: #ffffff;
+
+    /* Borders */
+    --border-color: #e2e8f0;
+    --border: 1px;
+
+    /* Border Radius */
+    --radius-small: 8px;
+    --radius-medium: 12px;
+    --radius-large: 20px;
+    --radius-xl: 24px;
+    --radius-full: 50%;
+
+    /* Shadows */
+    --card-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    --hover-shadow: 0 4px 15px rgba(15, 23, 42, 0.10);
+
+    /* Typography */
+    --font-family: 'Inter', sans-serif;
+
+    /* Font Sizes */
+    --font-small: 12px;
+    --font-normal: 14px;
+    --font-medium: 16px;
+    --font-large: 20px;
+    --font-xl: 24px;
+
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+}

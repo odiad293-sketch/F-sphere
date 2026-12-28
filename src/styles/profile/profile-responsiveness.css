@@ -1,0 +1,112 @@
+/* =====================================
+   TABLET AND DESKTOP
+===================================== */
+
+@media (min-width: 768px) {
+
+    .profile-cover {
+        height: 170px;
+    }
+
+    .profile-info {
+        padding: 0 25px 20px;
+    }
+
+    .profile-avatar-wrapper {
+        width: 145px;
+        height: 145px;
+        margin-top: -65px;
+    }
+
+    .profile-name-container h1 {
+        font-size: 25px;
+    }
+
+    .profile-tagline {
+        font-size: 17px;
+    }
+
+}
+
+
+/* =====================================
+   SMALL MOBILE SCREENS
+===================================== */
+
+@media (max-width: 480px) {
+
+    .profile-cover {
+        height: 110px;
+    }
+
+    .profile-info {
+        padding: 0 10px 15px;
+    }
+
+    .profile-identity {
+        gap: 8px;
+    }
+
+    .profile-avatar-wrapper {
+        width: 85px;
+        height: 85px;
+        margin-top: -35px;
+    }
+
+    .profile-avatar {
+        border-width: 3px;
+    }
+
+    .change-avatar-btn {
+        width: 30px;
+        height: 30px;
+    }
+
+    .profile-name-container h1 {
+        font-size: 16px;
+    }
+
+    .profile-name-container p {
+        font-size: 12px;
+    }
+
+    .edit-profile-btn {
+        padding: 7px;
+        font-size: 11px;
+    }
+
+    .profile-tagline {
+        font-size: 13px;
+        margin-bottom: 18px;
+    }
+
+    .stat-item strong {
+        font-size: 17px;
+    }
+
+    .stat-item span {
+        font-size: 13px;
+    }
+
+      .profile-about {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .profile-about h2 {
+        font-size: 16px;
+    }
+
+    .profile-about p {
+        font-size: 13px;
+    }
+
+    .profile-meta {
+        gap: 10px 15px;
+    }
+
+    .profile-meta span {
+        font-size: 12px;
+    }
+
+}

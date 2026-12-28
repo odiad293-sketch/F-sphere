@@ -261,6 +261,8 @@
         z-index: 3000;
         background: white;
         margin: 0 auto;
+        overflow-y: hidden;
+        overflow-x: hidden;
         padding-top: 40px;
     }
     
@@ -310,10 +312,24 @@
         font-size: 23px;
     }
     
-    /* Hide logout and notification badge */
+    /* Hide logout and  */
     #left-sidebar .nav-btn {
         display: none;
     }
+
+       .nav-link:hover {
+    background-color: transparent;
+    padding: 0;
+    border-radius: 0;
+    color: #1207b1;
+    box-shadow: none;
+    transform: scale(1.05);
+}
+
+.nav-link:active {
+    background-color: transparent;
+    transform: scale(0.95);
+}
     
     /* Hero section */
     .hero-content h1 {

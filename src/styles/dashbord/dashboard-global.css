@@ -1,8 +1,4 @@
 /* CSS Reset */
-html {
-    scroll-behavior: smooth;
-} 
-
 *,
 *::before,
 *::after {
@@ -25,3 +21,4 @@ body {
 button {
     cursor: pointer;
 }
+

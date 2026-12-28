@@ -1,0 +1,34 @@
+/* CSS Reset */
+html {
+    scroll-behavior: smooth;
+} 
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    min-height: 100vh;
+    line-height: 1.5;
+    align-items: center;
+    font-size: 16px;
+    font-family: inter, arial;
+    height: 100%;
+    margin: 0;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* profile layout */
+#profile-layout {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+}

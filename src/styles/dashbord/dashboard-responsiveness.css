@@ -109,6 +109,7 @@
         display: none;
     }
     
+    
     /* Mobile bottom navigation */
     #left-sidebar {
         position: fixed;
@@ -121,6 +122,20 @@
         margin: 0 auto;
         padding-top: 30px;
     }
+    
+    .nav-link:hover {
+    background-color: transparent;
+    padding: 0;
+    border-radius: 0;
+    color: #1207b1;
+    box-shadow: none;
+    transform: scale(1.05);
+}
+
+.nav-link:active {
+    background-color: transparent;
+    transform: scale(0.95);
+}
     
     #left-sidebar .community {
         display: none;
@@ -166,6 +181,7 @@
     /* Navigation icons */
     #left-sidebar .nav-link .material-symbols-outlined {
         font-size: 23px;
+        font-weight: 600;
     }
     
     /* Hide logout and notification badge */

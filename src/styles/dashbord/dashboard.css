@@ -9,14 +9,15 @@
 #main-feed {
     display: flex;
     flex-direction: column;
-    margin: 10px 10px 0;
+    margin: 10px 5px 0;
     flex: 1;
-    gap: 5px;
     position: sticky;
     top: 0;
+    gap: 10px;
     height: 100%;
     overflow-y: scroll;
     overflow-x: hidden;
+    background-color: var(--bg-primary);
 }
 
 /*hero styles */
@@ -31,8 +32,8 @@
     width: 100%;
     justify-content: space-between;
     border-radius: 20px;
-    border: 1px solid rgb(199, 195, 195);
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    border: var(--border) solid var(--border-color);
+    border-radius: var(--radius-medium);
 }
 
 .hero-image-wrapper img {
@@ -40,7 +41,7 @@
     height: 180px;
 }
 
-.hero-content h1{
+.hero-content h1 {
     font-size: clamp(24px, 5vw, 30px);
 }
 
@@ -61,11 +62,11 @@
     border-radius: 10px;
     padding-bottom: 15px;
     background: rgba(224, 223, 223, 0.336);
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
-    border: solid 1px rgb(199, 195, 195);
+    border: var(--border) solid var(--border-color);
+    border-radius: var(--radius-medium);
     overflow-y: hidden;
     overflow-x: auto;
-
+    
 }
 
 .create-post-container {
@@ -80,7 +81,7 @@
     height: 80%;
     padding-left: 10px;
     padding-right: 10px;
-
+    
 }
 
 .post-input {
@@ -153,4 +154,3 @@
     background-color: white;
     color: #1207b1;
 }
-

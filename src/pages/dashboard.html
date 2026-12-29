@@ -23,6 +23,7 @@
     <link rel="stylesheet" href="../styles/dashbord/left-sidebar.css">
     <link rel="stylesheet" href="../styles/dashbord/dashboard-post-feed.css">
     <link rel="stylesheet" href="../styles/dashbord/right-sidebar.css">
+    <link rel="stylesheet" href="../styles/variables.css">
     <link rel="stylesheet" href="../styles/dashbord/dashboard-responsiveness.css">
 </head>
 
@@ -216,475 +217,461 @@
                 </div>
             </section>
             
-            <section class="post-feed-container">
-                <header class="post-feed-header">
-                    <div class="filter">
-                        
-                        <button class="post-feed-search-options">
-                            <span class="material-symbols-outlined">
-                                schedule
-                            </span>
-                            Latest
-                        </button>
-                        
-                        <button class="post-feed-search-options">
-                            <span class="material-symbols-outlined">
-                                groups
-                            </span>
-                            Following
-                        </button>
-                        
-                        <button class="post-feed-search-options">
-                            <span class="material-symbols-outlined">
-                                trending_up
-                            </span>
-                            Popular
-                        </button>
+            
+            <!-- ==========================================
+     F-SPHERE DASHBOARD POST FEED
+=========================================== -->
+            
+            <section class="profile-post-feed dashboard-post-feed" aria-labelledby="dashboard-posts-heading">
+                
+                <!-- Feed Header -->
+                <header class="feed-header">
+                    
+                    <div class="feed-title">
+                        <h2 id="dashboard-posts-heading">Posts</h2>
+                        <span class="post-count">For you</span>
                     </div>
+                    
+                    <div class="feed-controls">
+                        
+                        <label class="sr-only" for="dashboard-post-sort">
+                            Sort posts
+                        </label>
+                        
+                        <select id="dashboard-post-sort" name="post-sort">
+                            <option value="latest">For you</option>
+                            <option value="latest">Latest</option>
+                            <option value="popular">Most Popular</option>
+                            <option value="oldest">Oldest</option>
+                        </select>
+                        
+                    </div>
+                    
                 </header>
                 
-                <!-- Post 1 -->
-                <article class="post">
-                    <header class="post-hearder">
-                        <button class="profile-image">
-                            <img src="https://i.pravatar.cc/100?img=12" alt="Alex profile picture" width="50" height="50">
-                        </button>
-                        <div class="user-info">
-                            <p class="user-name">FrontendKing</p>
-                            <p><time class="post-time" datetime="2026-12-20T16:05">2h ago <span>&middot;</span> <span class="material-symbols-outlined time-icon">public</span></time></p>
-                        </div>
-                        <button class="more-action">...</button>
-                    </header>
-                    <div class="post-content">
-                        <p>Just finished building my first React component! Finally understanding how reusable
-                            components make development easier.</p>
-                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=900" alt="Code displayed on a computer screen" width="400">
-                    </div>
-                    <div class="post-actions">
-                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">chat_bubble</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">share</span> Share</button>
-                    </div>
-                    <footer class="post-footer">
-                        <div class="post-stats">
-                            <p>12 Likes . 4 Comments . 2 Shares</p>
-                        </div>
-                    </footer>
-                </article>
                 
-                <!-- Post 2 -->
-                <article class="post">
-                    <header class="post-hearder">
-                        <button class="profile-image">
-                            <img src="https://i.pravatar.cc/100?img=47" alt="Sarah profile picture" width="50" height="50">
-                        </button>
-                        <div class="user-info">
-                            <p class="user-name">SarahCodes</p>
-                            <p><time class="post-time" datetime="2026-12-20T14:30">3h ago <span>&middot;</span> <span class="material-symbols-outlined time-icon">public</span></time></p>
-                        </div>
-                        <button class="more-action">...</button>
-                    </header>
-                    <div class="post-content">
-                        <p>Spent today improving my CSS Grid skills. It's amazing how much easier complex layouts become
-                            once you understand the fundamentals.</p>
-                        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=900" alt="Developer workspace with laptop" width="400">
-                    </div>
-                    <div class="post-actions">
-                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">chat_bubble</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">share</span> Share</button>
-                    </div>
-                    <footer class="post-footer">
-                        <div class="post-stats">
-                            <p>28 Likes . 9 Comments . 3 Shares</p>
-                        </div>
-                    </footer>
-                </article>
+                <!-- ======================================
+         POSTS CONTAINER
+    ======================================= -->
                 
-                <!-- Post 3 -->
-                <article class="post">
-                    <header class="post-hearder">
-                        <button class="profile-image">
-                            <img src="https://i.pravatar.cc/100?img=33" alt="David profile picture" width="50" height="50">
-                        </button>
-                        <div class="user-info">
-                            <p class="user-name">DavidBuilds</p>
-                            <p><time class="post-time" datetime="2026-12-20T12:15">5h ago <span>&middot;</span> <span class="material-symbols-outlined time-icon">public</span></time></p>
+                <div class="posts-container">
+                    
+                    
+                    <!-- POST 1: TEXT DISCUSSION -->
+                    <article class="post-card" aria-labelledby="post-1-author">
+                        
+                        <header class="post-header">
+                            
+                            <a href="../pages/profile.html?user=sarah" class="post-author">
+                            
+                                <img src="https://i.pravatar.cc/100?img=47" alt="" class="post-avatar" width="48" height="48">
+                                
+                                <div class="post-author-info">
+                                    
+                                    <h3 id="post-1-author">Sarah Williams</h3>
+                                    
+                                    <div class="post-meta">
+                                        <span>@sarahdev</span>
+                                        <span aria-hidden="true">·</span>
+                                        <time datetime="2026-12-29">15 minutes ago</time>
+                                        <span aria-hidden="true">·</span>
+                                        <span class="material-symbols-outlined">public</span>
+                                    </div>
+                                    
+                                </div>
+                                
+                            </a>
+                            
+                            <button class="post-more-btn" type="button" aria-label="More options for Sarah's post">
+                                <span class="material-symbols-outlined">more_horiz</span>
+                            </button>
+                            
+                        </header>
+                        
+                        <div class="post-content">
+                            
+                            <p>
+                                One thing I've learned while working with CSS is that
+                                understanding Flexbox and Grid makes building layouts
+                                so much easier.
+                                
+                                I used to struggle with positioning elements, but
+                                things are becoming clearer every day.
+                                
+                                Keep learning and keep building! 🚀
+                            </p>
+                            
                         </div>
-                        <button class="more-action">...</button>
-                    </header>
-                    <div class="post-content">
-                        <p>Finally connected my frontend application to Firebase Authentication. Understanding
-                            authentication flows has been a challenging but rewarding experience!</p>
-                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900" alt="Programming code on a monitor" width="400">
-                    </div>
-                    <div class="post-actions">
-                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">chat_bubble</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">share</span> Share</button>
-                    </div>
-                    <footer class="post-footer">
-                        <div class="post-stats">
-                            <p>35 Likes . 11 Comments . 5 Shares</p>
+                        
+                        <div class="post-engagement">
+                            
+                            <div class="engagement-reactions">
+                                <span class="material-symbols-outlined">thumb_up</span>
+                                <span>42 likes</span>
+                            </div>
+                            
+                            <div class="engagement-comments">
+                                <a href="../pages/post.html?id=post001#comments">12 comments</a>
+                                <span>·</span>
+                                <span>4 shares</span>
+                            </div>
+                            
                         </div>
-                    </footer>
-                </article>
+                        
+                        <footer class="post-actions">
+                            
+                            <button class="post-action like-action" type="button" aria-label="Like Sarah's post">
+                                <span class="material-symbols-outlined">thumb_up</span>
+                                <span>Like</span>
+                            </button>
+                            
+                            <a href="../pages/post.html?id=post001#comments" class="post-action comment-action">
+                                <span class="material-symbols-outlined">chat_bubble</span>
+                                <span>Comment</span>
+                            </a>
+                            
+                            <button class="post-action share-action" type="button" aria-label="Share Sarah's post">
+                                <span class="material-symbols-outlined">share</span>
+                                <span>Share</span>
+                            </button>
+                            
+                            <button class="post-action save-action" type="button" aria-label="Save Sarah's post">
+                                <span class="material-symbols-outlined">bookmark_border</span>
+                                <span>Save</span>
+                            </button>
+                            
+                        </footer>
+                        
+                    </article>
+                    
+                    
+                    
+                    <!-- POST 2: IMAGE POST -->
+                    <article class="post-card" aria-labelledby="post-2-author">
+                        
+                        <header class="post-header">
+                            
+                            <a href="../pages/profile.html?user=alex" class="post-author">
+                            
+                                <img src="https://i.pravatar.cc/100?img=12" alt="" class="post-avatar" width="48" height="48">
+                                
+                                <div class="post-author-info">
+                                    
+                                    <h3 id="post-2-author">Alex Morgan</h3>
+                                    
+                                    <div class="post-meta">
+                                        <span>@alexcodes</span>
+                                        <span aria-hidden="true">·</span>
+                                        <time datetime="2026-12-29">35 minutes ago</time>
+                                        <span aria-hidden="true">·</span>
+                                        <span class="material-symbols-outlined">public</span>
+                                    </div>
+                                    
+                                </div>
+                                
+                            </a>
+                            
+                            <button class="post-more-btn" type="button" aria-label="More options for Alex's post">
+                                <span class="material-symbols-outlined">more_horiz</span>
+                            </button>
+                            
+                        </header>
+                        
+                        <div class="post-content">
+                            
+                            <p>
+                                Finally completed my latest dashboard design!
+                                I've been experimenting with spacing, typography
+                                and responsive layouts.
+                                
+                                What do you think about this design?
+                                Feedback is welcome.
+                            </p>
+                            
+                        </div>
+                        
+                        <figure class="post-media">
+                            
+                            <a href="../pages/post.html?id=post002" class="post-media-link" aria-label="Open Alex's full image post">
+                            
+                                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000" alt="Developer workspace with a laptop displaying code" loading="lazy">
+                                
+                                <span class="media-open-indicator">
+                                    <span class="material-symbols-outlined">open_in_full</span>
+                                    View media
+                                </span>
+                                
+                            </a>
+                            
+                        </figure>
+                        
+                        <div class="post-engagement">
+                            
+                            <div class="engagement-reactions">
+                                <span class="material-symbols-outlined">thumb_up</span>
+                                <span>86 likes</span>
+                            </div>
+                            
+                            <div class="engagement-comments">
+                                <a href="../pages/post.html?id=post002#comments">23 comments</a>
+                                <span>·</span>
+                                <span>9 shares</span>
+                            </div>
+                            
+                        </div>
+                        
+                        <footer class="post-actions">
+                            
+                            <button class="post-action like-action" type="button" aria-label="Like Alex's post">
+                                <span class="material-symbols-outlined">thumb_up</span>
+                                <span>Like</span>
+                            </button>
+                            
+                            <a href="../pages/post.html?id=post002#comments" class="post-action comment-action">
+                                <span class="material-symbols-outlined">chat_bubble</span>
+                                <span>Comment</span>
+                            </a>
+                            
+                            <button class="post-action share-action" type="button" aria-label="Share Alex's post">
+                                <span class="material-symbols-outlined">share</span>
+                                <span>Share</span>
+                            </button>
+                            
+                            <button class="post-action save-action" type="button" aria-label="Save Alex's post">
+                                <span class="material-symbols-outlined">bookmark_border</span>
+                                <span>Save</span>
+                            </button>
+                            
+                        </footer>
+                        
+                    </article>
+                    
+                    
+                    
+                    <!-- POST 3: JAVASCRIPT CODE SNIPPET -->
+                    <article class="post-card" aria-labelledby="post-3-author">
+                        
+                        <header class="post-header">
+                            
+                            <a href="../pages/profile.html?user=david" class="post-author">
+                            
+                                <img src="https://i.pravatar.cc/100?img=33" alt="" class="post-avatar" width="48" height="48">
+                                
+                                <div class="post-author-info">
+                                    
+                                    <h3 id="post-3-author">David James</h3>
+                                    
+                                    <div class="post-meta">
+                                        <span>@davidjs</span>
+                                        <span aria-hidden="true">·</span>
+                                        <time datetime="2026-12-29">1 hour ago</time>
+                                        <span aria-hidden="true">·</span>
+                                        <span class="material-symbols-outlined">public</span>
+                                    </div>
+                                    
+                                </div>
+                                
+                            </a>
+                            
+                            <button class="post-more-btn" type="button" aria-label="More options for David's post">
+                                <span class="material-symbols-outlined">more_horiz</span>
+                            </button>
+                            
+                        </header>
+                        
+                        <div class="post-content">
+                            
+                            <p>
+                                A simple JavaScript trick I use frequently:
+                                destructuring objects.
+                                
+                                It makes accessing object properties much cleaner.
+                            </p>
+                            
+                        </div>
+                        
+                        <figure class="post-code">
+                            
+                            <a href="../pages/post.html?id=post003" class="code-preview-link" aria-label="Open full JavaScript code snippet">
+                            
+                                <div class="code-header">
+                                    
+                                    <div class="code-file-info">
+                                        <span class="material-symbols-outlined">code</span>
+                                        <span>JavaScript</span>
+                                        <span class="code-language">.js</span>
+                                    </div>
+                                    
+                                    <span class="material-symbols-outlined">open_in_full</span>
+                                    
+                                </div>
+                                
+                                <pre><code>const developer = {
+    name: "David",
+    role: "Frontend Developer",
+    experience: "2 years"
+};
+
+const { name, role } = developer;
+
+console.log(name, role);</code></pre>
+                                
+                                <div class="code-preview-footer">
+                                    <span>Click to view full code</span>
+                                    <span class="material-symbols-outlined">arrow_forward</span>
+                                </div>
+                                
+                            </a>
+                            
+                        </figure>
+                        
+                        <div class="post-engagement">
+                            
+                            <div class="engagement-reactions">
+                                <span class="material-symbols-outlined">thumb_up</span>
+                                <span>31 likes</span>
+                            </div>
+                            
+                            <div class="engagement-comments">
+                                <a href="../pages/post.html?id=post003#comments">7 comments</a>
+                                <span>·</span>
+                                <span>3 shares</span>
+                            </div>
+                            
+                        </div>
+                        
+                        <footer class="post-actions">
+                            
+                            <button class="post-action like-action" type="button" aria-label="Like David's post">
+                                <span class="material-symbols-outlined">thumb_up</span>
+                                <span>Like</span>
+                            </button>
+                            
+                            <a href="../pages/post.html?id=post003#comments" class="post-action comment-action">
+                                <span class="material-symbols-outlined">chat_bubble</span>
+                                <span>Comment</span>
+                            </a>
+                            
+                            <button class="post-action share-action" type="button" aria-label="Share David's post">
+                                <span class="material-symbols-outlined">share</span>
+                                <span>Share</span>
+                            </button>
+                            
+                            <button class="post-action save-action" type="button" aria-label="Save David's post">
+                                <span class="material-symbols-outlined">bookmark_border</span>
+                                <span>Save</span>
+                            </button>
+                            
+                        </footer>
+                        
+                    </article>
+                    
+                    
+                    
+                    <!-- POST 4: QUESTION / DISCUSSION -->
+                    <article class="post-card" aria-labelledby="post-4-author">
+                        
+                        <header class="post-header">
+                            
+                            <a href="../pages/profile.html?user=emily" class="post-author">
+                            
+                                <img src="https://i.pravatar.cc/100?img=44" alt="" class="post-avatar" width="48" height="48">
+                                
+                                <div class="post-author-info">
+                                    
+                                    <h3 id="post-4-author">Emily Carter</h3>
+                                    
+                                    <div class="post-meta">
+                                        <span>@emilydev</span>
+                                        <span aria-hidden="true">·</span>
+                                        <time datetime="2026-12-29">2 hours ago</time>
+                                        <span aria-hidden="true">·</span>
+                                        <span class="material-symbols-outlined">public</span>
+                                    </div>
+                                    
+                                </div>
+                                
+                            </a>
+                            
+                            <button class="post-more-btn" type="button" aria-label="More options for Emily's post">
+                                <span class="material-symbols-outlined">more_horiz</span>
+                            </button>
+                            
+                        </header>
+                        
+                        <div class="post-content">
+                            
+                            <p>
+                                Frontend developers, what do you think is the
+                                most challenging part of learning React?
+                                
+                                For me, understanding component state and
+                                how data flows between components took some time.
+                                
+                                I'd love to hear your experiences!
+                            </p>
+                            
+                        </div>
+                        
+                        <div class="post-engagement">
+                            
+                            <div class="engagement-reactions">
+                                <span class="material-symbols-outlined">thumb_up</span>
+                                <span>54 likes</span>
+                            </div>
+                            
+                            <div class="engagement-comments">
+                                <a href="../pages/post.html?id=post004#comments">28 comments</a>
+                                <span>·</span>
+                                <span>6 shares</span>
+                            </div>
+                            
+                        </div>
+                        
+                        <footer class="post-actions">
+                            
+                            <button class="post-action like-action" type="button" aria-label="Like Emily's post">
+                                <span class="material-symbols-outlined">thumb_up</span>
+                                <span>Like</span>
+                            </button>
+                            
+                            <a href="../pages/post.html?id=post004#comments" class="post-action comment-action">
+                                <span class="material-symbols-outlined">chat_bubble</span>
+                                <span>Comment</span>
+                            </a>
+                            
+                            <button class="post-action share-action" type="button" aria-label="Share Emily's post">
+                                <span class="material-symbols-outlined">share</span>
+                                <span>Share</span>
+                            </button>
+                            
+                            <button class="post-action save-action" type="button" aria-label="Save Emily's post">
+                                <span class="material-symbols-outlined">bookmark_border</span>
+                                <span>Save</span>
+                            </button>
+                            
+                        </footer>
+                        
+                    </article>
+                    
+                </div>
                 
-                <!-- Post 4 -->
-                <article class="post">
-                    <header class="post-hearder">
-                        <button class="profile-image">
-                            <img src="https://i.pravatar.cc/100?img=5" alt="Michael profile picture" width="50" height="50">
-                        </button>
-                        <div class="user-info">
-                            <p class="user-name">MichaelDev</p>
-                            <p><time class="post-time" datetime="2026-12-20T10:00">7h ago <span>&middot;</span> <span class="material-symbols-outlined time-icon">public</span></time></p>
-                        </div>
-                        <button class="more-action">...</button>
-                    </header>
-                    <div class="post-content">
-                        <p>Today I learned why semantic HTML matters. Using the right elements makes websites more
-                            accessible and easier to maintain. Small details, big difference!</p>
-                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900" alt="Person working on a laptop" width="400">
-                    </div>
-                    <div class="post-actions">
-                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">chat_bubble</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">share</span> Share</button>
-                    </div>
-                    <footer class="post-footer">
-                        <div class="post-stats">
-                            <p>19 Likes . 6 Comments . 1 Share</p>
-                        </div>
-                    </footer>
-                </article>
-                
-                <!-- Post 5 -->
-                <article class="post">
-                    <header class="post-hearder">
-                        <button class="profile-image">
-                            <img src="https://i.pravatar.cc/100?img=68" alt="Emma profile picture" width="50" height="50">
-                        </button>
-                        <div class="user-info">
-                            <p class="user-name">EmmaFrontend</p>
-                            <p><time class="post-time" datetime="2026-12-20T08:20">9h ago <span>&middot;</span> <span class="material-symbols-outlined time-icon">public</span></time></p>
-                        </div>
-                        <button class="more-action">...</button>
-                    </header>
-                    <div class="post-content">
-                        <p>Responsive design is more than making things fit on a smaller screen. I've been learning
-                            about mobile-first development and it's changing how I approach layouts.</p>
-                    </div>
-                    <div class="post-actions">
-                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">chat_bubble</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">share</span> Share</button>
-                    </div>
-                    <footer class="post-footer">
-                        <div class="post-stats">
-                            <p>42 Likes . 13 Comments . 6 Shares</p>
-                        </div>
-                    </footer>
-                </article>
-                
-                <!-- Post 6 -->
-                <article class="post">
-                    <header class="post-hearder">
-                        <button class="profile-image">
-                            <img src="https://i.pravatar.cc/100?img=60" alt="Daniel profile picture" width="50" height="50">
-                        </button>
-                        <div class="user-info">
-                            <p class="user-name">DanielBackend</p>
-                            <p><time class="post-time" datetime="2026-12-19T22:30">Yesterday <span>&middot;</span> <span class="material-symbols-outlined time-icon">public</span></time></p>
-                        </div>
-                        <button class="more-action">...</button>
-                    </header>
-                    <div class="post-content">
-                        <p>Started learning Node.js today! Moving from frontend into backend development is a completely
-                            different experience. Excited for what's ahead.</p>
-                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=900" alt="Programming workspace" width="400">
-                    </div>
-                    <div class="post-actions">
-                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">chat_bubble</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">share</span> Share</button>
-                    </div>
-                    <footer class="post-footer">
-                        <div class="post-stats">
-                            <p>31 Likes . 8 Comments . 4 Shares</p>
-                        </div>
-                    </footer>
-                </article>
-                
-                <!-- Post 7 -->
-                <article class="post">
-                    <header class="post-hearder">
-                        <button class="profile-image">
-                            <img src="https://i.pravatar.cc/100?img=44" alt="Olivia profile picture" width="50" height="50">
-                        </button>
-                        <div class="user-info">
-                            <p class="user-name">OliviaDesigns</p>
-                            <p><time class="post-time" datetime="2026-12-19T19:00">Yesterday <span>&middot;</span> <span class="material-symbols-outlined time-icon">public</span></time></p>
-                        </div>
-                        <button class="more-action">...</button>
-                    </header>
-                    <div class="post-content">
-                        <p>Sharing a little preview of my latest landing page design. I've been focusing on clean
-                            typography, consistent spacing and a better user experience. What do you think?</p>
-                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=900" alt="Website design on a computer" width="400">
-                    </div>
-                    <div class="post-actions">
-                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">chat_bubble</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">share</span> Share</button>
-                    </div>
-                    <footer class="post-footer">
-                        <div class="post-stats">
-                            <p>56 Likes . 18 Comments . 9 Shares</p>
-                        </div>
-                    </footer>
-                </article>
-                
-                <!-- Post 8 -->
-                <article class="post">
-                    <header class="post-hearder">
-                        <button class="profile-image">
-                            <img src="https://i.pravatar.cc/100?img=14" alt="Chris profile picture" width="50" height="50">
-                        </button>
-                        <div class="user-info">
-                            <p class="user-name">ChrisJavaScript</p>
-                            <p><time class="post-time" datetime="2026-12-19T16:40">Yesterday <span>&middot;</span> <span class="material-symbols-outlined time-icon">public</span></time></p>
-                        </div>
-                        <button class="more-action">...</button>
-                    </header>
-                    <div class="post-content">
-                        <p>Promises, async and await finally make sense to me! JavaScript becomes much easier when you
-                            understand what's happening behind the scenes.</p>
-                        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=900" alt="JavaScript code on a screen" width="400">
-                    </div>
-                    <div class="post-actions">
-                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">chat_bubble</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">share</span> Share</button>
-                    </div>
-                    <footer class="post-footer">
-                        <div class="post-stats">
-                            <p>24 Likes . 7 Comments . 3 Shares</p>
-                        </div>
-                    </footer>
-                </article>
-                
-                <!-- Post 9 -->
-                <article class="post">
-                    <header class="post-hearder">
-                        <button class="profile-image">
-                            <img src="https://i.pravatar.cc/100?img=49" alt="Sophia profile picture" width="50" height="50">
-                        </button>
-                        <div class="user-info">
-                            <p class="user-name">SophiaTech</p>
-                            <p><time class="post-time" datetime="2026-12-19T13:00">Yesterday <span>&middot;</span> <span class="material-symbols-outlined time-icon">public</span></time></p>
-                        </div>
-                        <button class="more-action">...</button>
-                    </header>
-                    <div class="post-content">
-                        <p>
-                            One thing I wish I understood earlier: Git is not just for uploading code. Learning branches,
-                            commits and merge conflicts has completely improved my workflow.
-                        </p>
-                    </div>
-                    <div class="post-actions">
-                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">chat_bubble</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">share</span> Share</button>
-                    </div>
-                    <footer class="post-footer">
-                        <div class="post-stats">
-                            <p>37 Likes . 10 Comments . 5 Shares</p>
-                        </div>
-                    </footer>
-                </article>
-                
-                <!-- Post 10 -->
-                <article class="post">
-                    <header class="post-hearder">
-                        <button class="profile-image">
-                            <img src="https://i.pravatar.cc/100?img=53" alt="James profile picture" width="50" height="50">
-                        </button>
-                        <div class="user-info">
-                            <p class="user-name">JamesReact</p>
-                            <p><time class="post-time" datetime="2026-12-19T10:15">Yesterday <span>&middot;</span> <span class="material-symbols-outlined time-icon">public</span></time></p>
-                        </div>
-                        <button class="more-action">...</button>
-                    </header>
-                    <div class="post-content">
-                        <p>React hooks are becoming more familiar. Today I explored useState and useEffect and built a
-                            small application to practise them.</p>
-                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=900" alt="Team collaborating around computers" width="400">
-                    </div>
-                    <div class="post-actions">
-                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">chat_bubble</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">share</span> Share</button>
-                    </div>
-                    <footer class="post-footer">
-                        <div class="post-stats">
-                            <p>48 Likes . 15 Comments . 7 Shares</p>
-                        </div>
-                    </footer>
-                </article>
-                
-                <!-- Post 11 -->
-                <article class="post">
-                    <header class="post-hearder">
-                        <button class="profile-image">
-                            <img src="https://i.pravatar.cc/100?img=25" alt="Grace profile picture" width="50" height="50">
-                        </button>
-                        <div class="user-info">
-                            <p class="user-name">GraceUI</p>
-                            <p><time class="post-time" datetime="2026-12-18T18:00">2 days ago <span>&middot;</span>
-                                    <span class="material-symbols-outlined time-icon">public</span></time></p>
-                        </div>
-                        <button class="more-action">...</button>
-                    </header>
-                    <div class="post-content">
-                        <p>Accessibility matters! I've started testing my projects with keyboard navigation and paying
-                            more attention to labels, contrast and meaningful alt text.</p>
-                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900" alt="Modern workspace" width="400">
-                    </div>
-                    <div class="post-actions">
-                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">chat_bubble</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">share</span> Share</button>
-                    </div>
-                    <footer class="post-footer">
-                        <div class="post-stats">
-                            <p>21 Likes . 5 Comments . 2 Shares</p>
-                        </div>
-                    </footer>
-                </article>
-                
-                <!-- Post 12 -->
-                <article class="post">
-                    <header class="post-hearder">
-                        <button class="profile-image">
-                            <img src="https://i.pravatar.cc/100?img=57" alt="Ryan profile picture" width="50" height="50">
-                        </button>
-                        <div class="user-info">
-                            <p class="user-name">RyanFullStack</p>
-                            <p><time class="post-time" datetime="2026-12-18T14:30">2 days ago <span>&middot;</span>
-                                    <span class="material-symbols-outlined time-icon">public</span></time></p>
-                        </div>
-                        <button class="more-action">...</button>
-                    </header>
-                    <div class="post-content">
-                        <p>Finally deployed my first full-stack application! There is still a lot to improve, but seeing
-                            everything work outside my local environment feels great.</p>
-                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900" alt="Digital technology and network connections" width="400">
-                    </div>
-                    <div class="post-actions">
-                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">chat_bubble</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">share</span> Share</button>
-                    </div>
-                    <footer class="post-footer">
-                        <div class="post-stats">
-                            <p>63 Likes . 22 Comments . 11 Shares</p>
-                        </div>
-                    </footer>
-                </article>
-                
-                <!-- Post 13 -->
-                <article class="post">
-                    <header class="post-hearder">
-                        <button class="profile-image">
-                            <img src="https://i.pravatar.cc/100?img=32" alt="Mia profile picture" width="50" height="50">
-                        </button>
-                        <div class="user-info">
-                            <p class="user-name">MiaWebDev</p>
-                            <p><time class="post-time" datetime="2026-12-18T11:00">2 days ago <span>&middot;</span>
-                                    <span class="material-symbols-outlined time-icon">public</span></time></p>
-                        </div>
-                        <button class="more-action">...</button>
-                    </header>
-                    <div class="post-content">
-                        <p>Debugging is becoming one of my favourite parts of development. The satisfaction of finding
-                            and fixing a stubborn bug is unmatched!</p>
-                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900" alt="Computer hardware and electronic components" width="400">
-                    </div>
-                    <div class="post-actions">
-                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">chat_bubble</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">share</span> Share</button>
-                    </div>
-                    <footer class="post-footer">
-                        <div class="post-stats">
-                            <p>17 Likes . 6 Comments . 1 Share</p>
-                        </div>
-                    </footer>
-                </article>
-                
-                <!-- Post 14 -->
-                <article class="post">
-                    <header class="post-hearder">
-                        <button class="profile-image">
-                            <img src="https://i.pravatar.cc/100?img=11" alt="Noah profile picture" width="50" height="50">
-                        </button>
-                        <div class="user-info">
-                            <p class="user-name">NoahDeveloper</p>
-                            <p><time class="post-time" datetime="2026-12-17T16:20">3 days ago <span>&middot;</span>
-                                    <span class="material-symbols-outlined time-icon">public</span></time></p>
-                        </div>
-                        <button class="more-action">...</button>
-                    </header>
-                    <div class="post-content">
-                        <p>Working on a personal portfolio website this week. I'm trying to make it simple, responsive
-                            and easy to navigate. Feedback from other developers would be appreciated!</p>
-                        <img src="https://images.unsplash.com/photo-1484417894907-623942c8ee29?w=900" alt="Laptop on a developer's desk" width="400">
-                    </div>
-                    <div class="post-actions">
-                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">chat_bubble</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">share</span> Share</button>
-                    </div>
-                    <footer class="post-footer">
-                        <div class="post-stats">
-                            <p>29 Likes . 12 Comments . 4 Shares</p>
-                        </div>
-                    </footer>
-                </article>
-                
-                <!-- Post 15 -->
-                <article class="post">
-                    <header class="post-hearder">
-                        <button class="profile-image">
-                            <img src="https://i.pravatar.cc/100?img=16" alt="Ethan profile picture" width="50" height="50">
-                        </button>
-                        <div class="user-info">
-                            <p class="user-name">EthanCode</p>
-                            <p><time class="post-time" datetime="2026-12-17T09:30">3 days ago <span>&middot;</span>
-                                    <span class="material-symbols-outlined time-icon">public</span></time></p>
-                        </div>
-                        <button class="more-action">...</button>
-                    </header>
-                    <div class="post-content">
-                        <p>A reminder to every beginner developer: don't rush the learning process. Understanding the
-                            fundamentals will save you so much time later. Keep building!</p>
-                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900" alt="Developer learning at a computer" width="400">
-                    </div>
-                    <div class="post-actions">
-                        <button class="post-action"><span class="material-symbols-outlined">thumb_up</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">chat_bubble</span></button>
-                        <button class="post-action post-action-border"><span class="material-symbols-outlined">share</span> Share</button>
-                    </div>
-                    <footer class="post-footer">
-                        <div class="post-stats">
-                            <p>74 Likes . 26 Comments . 13 Shares</p>
-                        </div>
-                    </footer>
-                </article>
-                
+                <!-- Load More -->
+                <div class="load-more-container">
+                    
+                    <button class="load-more-btn" type="button">
+                        Load More Posts
+                        
+                        <span class="material-symbols-outlined">
+                            expand_more
+                        </span>
+                    </button>
+                    
+                </div>
                 
             </section>
+            
+            
         </main>
         
         

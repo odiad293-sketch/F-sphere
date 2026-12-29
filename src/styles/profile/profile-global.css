@@ -20,6 +20,7 @@ body {
     font-family: inter, arial;
     height: 100%;
     margin: 0;
+    background: var(--bg-primary);
 }
 
 button {

@@ -1,60 +1,21 @@
-:root {
-    /* Brand */
-    --primary-color: #1207b1;
-    --primary-hover: #0e0590;
-    --primary-light: #e8e7ff;
-
-    /* Backgrounds */
-    --bg-primary: #ffffff;
-    --bg-secondary: #f8fafc;
-    --bg-tertiary: #f1f5f9;
-    --bg-blur: #f1f5f9ee;
-
-    /* Text */
-    --text-primary: #1e293b;
-    --text-secondary: #64748b;
-    --text-muted: #94a3b8;
-    --text-white: #ffffff;
-
-    /* Borders */
-    --border-color: #e2e8f0;
-    --border: 1px;
-
-    /* Border Radius */
-    --radius-small: 8px;
-    --radius-medium: 12px;
-    --radius-large: 20px;
-    --radius-xl: 24px;
-    --radius-full: 50%;
-
-    /* Shadows */
-    --card-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
-    --hover-shadow: 0 4px 15px rgba(15, 23, 42, 0.10);
-
-    /* Typography */
-    --font-family: 'Inter', sans-serif;
-
-    /* Font Sizes */
-    --font-small: 12px;
-    --font-normal: 14px;
-    --font-medium: 16px;
-    --font-large: 20px;
-    --font-xl: 24px;
-
-    /* Transitions */
-    --transition-fast: 0.2s ease;
-    --transition-normal: 0.3s ease;
+#profile-layout{
+    display: flex;
+    flex-direction: row;
+    height: 100%;
 }
 
-#profile-main{
-  display:flex;
-  flex-direction: column;
-  gap: 5px;
-  margin-top: 10px;
-  margin-bottom: 10px;
-  margin-left: 5px;
-  margin-right: 5px;
-  background-color: var(--bg-secondary);
+#profile-main {
+    display: flex;
+    flex-direction: column;
+    margin: 10px 5px 0;
+    flex: 1;
+    position: sticky;
+    top: 0;
+    gap: 10px;
+    height: 100%;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    background-color: var(--bg-primary);
 }
 
 /* =====================================
@@ -70,7 +31,6 @@
     border-radius: var(--radius-large);
     box-shadow: var(--card-shadow);
     overflow: hidden;
-    margin-bottom: 15px;
 }
 
 
@@ -82,12 +42,10 @@
     position: relative;
     width: 100%;
     height: 130px;
-    background: linear-gradient(
-        120deg,
-        #087bfa,
-        #0045ed,
-        #65b5ff
-    );
+    background: linear-gradient(120deg,
+            #087bfa,
+            #0045ed,
+            #65b5ff);
 }
 
 .profile-cover img {
@@ -101,27 +59,27 @@
     position: absolute;
     top: 12px;
     right: 15px;
-
+    
     display: flex;
     align-items: center;
     gap: 5px;
-
+    
     padding: 8px 12px;
     border: none;
     border-radius: 20px;
-
+    
     background: var(--primary-color);
     color: white;
-
+    
     font-family: var(--font-family);
     font-weight: 600;
-
-    transition:var( --transition-fast);
+    
+    transition: var(--transition-fast);
 }
 
-.edit-cover-btn:hover{
-  background-color: var(  --bg-blur);
-  color: var(--text-primary);
+.edit-cover-btn:hover {
+    background-color: var(--bg-blur);
+    color: var(--text-primary);
 }
 
 /* =====================================
@@ -163,7 +121,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-
+    
     border-radius: 50%;
     border: 5px solid white;
     box-shadow: var(--card-shadow);
@@ -173,17 +131,17 @@
     position: absolute;
     bottom: 5px;
     right: 0;
-
+    
     width: 40px;
     height: 40px;
-
+    
     display: flex;
     align-items: center;
     justify-content: center;
-
+    
     border: 3px solid white;
     border-radius: 50%;
-
+    
     background: var(--primary-color);
     color: white;
 }
@@ -217,24 +175,24 @@
     align-items: center;
     justify-content: center;
     gap: 5px;
-
+    
     padding: 10px 12px;
-
+    
     border: none;
     border-radius: 20px;
-
-    background: var(  --primary-color);
-    color: var( --text-white);
-
+    
+    background: var(--primary-color);
+    color: var(--text-white);
+    
     font-weight: 600;
     white-space: nowrap;
-
+    
     transition: var(--transition-fast);
 }
 
-.edit-profile-btn:hover{
- background-color: var( --bg-blur);
- color: var(--text-primary);
+.edit-profile-btn:hover {
+    background-color: var(--bg-blur);
+    color: var(--text-primary);
 }
 
 /* =====================================

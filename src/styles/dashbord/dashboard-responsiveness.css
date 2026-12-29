@@ -39,53 +39,54 @@
 ========================================= */
 
 @media (max-width: 600px) {
-    
+
     /* Dashboard layout */
     #dashbord-layout {
         display: flex;
         flex-direction: column;
         height: 100%;
     }
-    
-    #main-feed {
+
+    #main-feed,
+    #profile-main {
         margin-left: 5px;
         margin-right: 0;
         padding-bottom: 60px;
     }
-    
+
     /* Posts */
     .post {
         margin: 0 5px;
         padding: 5px;
     }
-    
+
     .post-content p {
         font-size: clamp(8px, 5vw, 15px);
     }
-    
+
     /* Header */
     .main-header {
         display: flex;
         justify-content: space-between;
     }
-    
+
     .project-name-container p {
         font-size: 1rem;
         font-weight: bold;
     }
-    
+
     .project-name-container span {
         font-size: 0.7rem;
     }
-    
+
     .middle-section {
         display: none;
     }
-    
+
     .search-icon {
         display: flex;
     }
-    
+
     .search-icon a {
         position: relative;
         background: none;
@@ -95,21 +96,21 @@
         text-decoration: none;
         transition: 0.2s ease;
     }
-    
+
     .search-icon a:hover {
         transform: scale(1.05);
     }
-    
+
     .search-icon a:active {
         transform: scale(0.95);
     }
-    
+
     /* Sidebars */
     #right-sidebar {
         display: none;
     }
-    
-    
+
+
     /* Mobile bottom navigation */
     #left-sidebar {
         position: fixed;
@@ -122,25 +123,25 @@
         margin: 0 auto;
         padding-top: 30px;
     }
-    
-    .nav-link:hover {
-    background-color: transparent;
-    padding: 0;
-    border-radius: 0;
-    color: #1207b1;
-    box-shadow: none;
-    transform: scale(1.05);
-}
 
-.nav-link:active {
-    background-color: transparent;
-    transform: scale(0.95);
-}
-    
+    .nav-link:hover {
+        background-color: transparent;
+        padding: 0;
+        border-radius: 0;
+        color: #1207b1;
+        box-shadow: none;
+        transform: scale(1.05);
+    }
+
+    .nav-link:active {
+        background-color: transparent;
+        transform: scale(0.95);
+    }
+
     #left-sidebar .community {
         display: none;
     }
-    
+
     /* Navigation container */
     #left-sidebar .nav-container {
         display: flex;
@@ -150,7 +151,7 @@
         width: 100%;
         height: 100%;
     }
-    
+
     /* Navigation links container */
     #left-sidebar .nav-container nav {
         display: flex;
@@ -159,7 +160,7 @@
         align-items: center;
         width: 100%;
     }
-    
+
     /* Individual navigation items */
     #left-sidebar .nav-container nav>div {
         display: flex;
@@ -167,7 +168,7 @@
         justify-content: center;
         align-items: center;
     }
-    
+
     /* Navigation link appearance */
     #left-sidebar .nav-link {
         display: flex;
@@ -177,42 +178,42 @@
         font-size: 8px;
         text-decoration: none;
     }
-    
+
     /* Navigation icons */
     #left-sidebar .nav-link .material-symbols-outlined {
         font-size: 23px;
         font-weight: 600;
     }
-    
+
     /* Hide logout and notification badge */
     #left-sidebar .nav-btn,
     #left-sidebar .nav-container>div {
         display: none;
     }
-    
+
     #left-sidebar {
         display: flex;
     }
-    
+
     /* Hero section */
     .hero-container {
         height: 150px;
     }
-    
+
     .hero-content h1 {
         font-size: clamp(15px, 5vw, 23px);
     }
-    
+
     .hero-content p {
         font-size: clamp(10px, 3vw, 14px);
     }
-    
+
     .hero-image-wrapper img {
         width: 140px;
         height: 120px;
         object-fit: cover;
     }
-    
+
     /* Post options */
     .post-options {
         display: flex;
@@ -242,15 +243,17 @@
 ========================================= */
 
 @media (min-width: 601px) and (max-width: 899px) {
-    #main-feed {
+
+    #main-feed,
+    #profile-main {
         padding-bottom: 60px;
     }
-    
+
     /* Sidebars */
     #right-sidebar {
         display: none;
     }
-    
+
     /* Tablet bottom navigation */
     #left-sidebar {
         position: fixed;
@@ -265,11 +268,11 @@
         overflow-x: hidden;
         padding-top: 40px;
     }
-    
+
     #left-sidebar .community {
         display: none;
     }
-    
+
     /* Navigation container */
     #left-sidebar .nav-container {
         display: flex;
@@ -279,7 +282,7 @@
         width: 100%;
         height: 100%;
     }
-    
+
     /* Navigation links container */
     #left-sidebar .nav-container nav {
         display: flex;
@@ -288,7 +291,7 @@
         align-items: center;
         width: 100%;
     }
-    
+
     /* Individual navigation items */
     #left-sidebar .nav-container nav>div {
         display: flex;
@@ -296,7 +299,7 @@
         justify-content: center;
         align-items: center;
     }
-    
+
     /* Navigation link appearance */
     #left-sidebar .nav-link {
         display: flex;
@@ -306,54 +309,114 @@
         font-size: 15px;
         text-decoration: none;
     }
-    
+
     /* Navigation icons */
     #left-sidebar .nav-link .material-symbols-outlined {
         font-size: 23px;
     }
-    
+
     /* Hide logout and  */
     #left-sidebar .nav-btn {
         display: none;
     }
 
-       .nav-link:hover {
-    background-color: transparent;
-    padding: 0;
-    border-radius: 0;
-    color: #1207b1;
-    box-shadow: none;
-    transform: scale(1.05);
-}
+    .nav-link:hover {
+        background-color: transparent;
+        padding: 0;
+        border-radius: 0;
+        color: #1207b1;
+        box-shadow: none;
+        transform: scale(1.05);
+    }
 
-.nav-link:active {
-    background-color: transparent;
-    transform: scale(0.95);
-}
-    
+    .nav-link:active {
+        background-color: transparent;
+        transform: scale(0.95);
+    }
+
     /* Hero section */
     .hero-content h1 {
         font-size: clamp(20px, 4vw, 25px);
     }
-    
+
     .hero-image-wrapper img {
         width: 200px;
         height: 180px;
         object-fit: cover;
     }
-    
+
     /* Post options */
     .post-option {
         font-size: clamp(10px, 1.5vw, 15px);
         width: 100px;
         padding: 10px;
     }
-    
+
     .option-wrapper {
         justify-content: space-around;
         width: 100%;
     }
 }
+
+
+/* ========================================
+  Responsiveness for post feed
+======================================== */
+
+@media (max-width: 600px) {
+
+    .feed-header {
+        padding: 15px;
+    }
+
+    .feed-title h2 {
+        font-size: var(--font-medium);
+    }
+
+    .post-card {
+        padding: 15px;
+    }
+
+    .post-media img {
+        max-height: 300px;
+    }
+
+    .post-actions {
+        gap: 2px;
+    }
+
+    .post-action {
+        flex-direction: column;
+        gap: 4px;
+        padding: 9px 2px;
+    }
+
+    .post-action .material-symbols-outlined {
+        font-size: 20px;
+    }
+
+    .code-preview-link pre {
+        font-size: 11px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .post-engagement {
+        flex-wrap: wrap;
+    }
+
+    .engagement-comments {
+        font-size: 11px;
+    }
+
+    .post-meta {
+        font-size: 10px;
+    }
+
+}
+
 
 
 /* =========================================
@@ -362,17 +425,17 @@
 ========================================= */
 
 @media (min-width: 900px) and (max-width: 1249px) {
-    
+
     /* Keep left sidebar, hide right sidebar */
     #right-sidebar {
         display: none;
     }
-    
+
     /* Hero section */
     .hero-content h1 {
         font-size: clamp(20px, 3vw, 25px);
     }
-    
+
     /* Post options */
     .option-wrapper {
         justify-content: space-around;
@@ -387,20 +450,20 @@
 ========================================= */
 
 @media (min-width: 1250px) {
-    
+
     /* Display both sidebars */
     #left-sidebar,
     #right-sidebar {
         display: flex;
     }
-    
+
     /* Post options */
     .option-wrapper {
         justify-content: space-around;
         width: 100%;
     }
-    
-    .post-feed-container {
+
+    .posts-container {
         height: 100vh;
         overflow-y: scroll;
         overflow-x: hidden;

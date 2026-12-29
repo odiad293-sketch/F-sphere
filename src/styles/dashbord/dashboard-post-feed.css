@@ -19,6 +19,7 @@
     justify-content: space-between;
     gap: 15px;
     padding: 18px 20px;
+    position: sticky;
 
     background: var(--bg-primary);
     border: var(--border) solid var(--border-color);
@@ -594,63 +595,4 @@
 .read-more:focus-visible {
     outline: 2px solid var(--primary-color);
     outline-offset: 3px;
-}
-
-
-/* ========================================
-   RESPONSIVENESS
-======================================== */
-
-@media (max-width: 600px) {
-
-    .feed-header {
-        padding: 15px;
-    }
-
-    .feed-title h2 {
-        font-size: var(--font-medium);
-    }
-
-    .post-card {
-        padding: 15px;
-    }
-
-    .post-media img {
-        max-height: 300px;
-    }
-
-    .post-actions {
-        gap: 2px;
-    }
-
-    .post-action {
-        flex-direction: column;
-        gap: 4px;
-        padding: 9px 2px;
-    }
-
-    .post-action .material-symbols-outlined {
-        font-size: 20px;
-    }
-
-    .code-preview-link pre {
-        font-size: 11px;
-    }
-
-}
-
-@media (max-width: 380px) {
-
-    .post-engagement {
-        flex-wrap: wrap;
-    }
-
-    .engagement-comments {
-        font-size: 11px;
-    }
-
-    .post-meta {
-        font-size: 10px;
-    }
-
 }

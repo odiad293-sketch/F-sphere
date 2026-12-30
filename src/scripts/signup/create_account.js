@@ -1,6 +1,7 @@
 import {
     createUserWithEmailAndPassword,
     sendEmailVerification,
+    onAuthStateChanged
 } from 'https://www.gstatic.com/firebasejs/12.18.0/firebase-auth.js';
 
 import {
@@ -14,7 +15,32 @@ import { lodingState } from '../../utils/auth_UI_helper.js';
 import { handleSignupError } from "../../utils/authErrorHandler.js"
 import { displaySignupError, hideSignupError } from "../../utils/authErrorDisplayer.js"
 
+// avoid duplicate accounts creations 
 let isigning = false;
+
+// avoid the page from navigating before the date is been save to the database 
+let creatingAccount = false;
+
+emailVerificationChecker()
+
+// check if a user is authenticated but email not to verified
+function emailVerificationChecker() {
+    onAuthStateChanged(auth, async (user) => {
+        if (user) {
+            await user.reload();
+            if (!creatingAccount) {
+                if (user.emailVerified) {
+                    // Allow dashboard access
+                    window.location.href = "./src/pages/dashboard.html"
+                } else {
+                    // Redirect to verification page
+                    window.location.href = "./src/pages/email_verification.html";
+                }
+            }
+        }
+    });
+}
+
 
 // Create a new account
 export const createAccount = async () => {
@@ -48,6 +74,7 @@ export const createAccount = async () => {
     }
     
     isigning = true;
+    creatingAccount = true;
     lodingState(true);
     
     let authUserCreated = false;
@@ -73,13 +100,12 @@ export const createAccount = async () => {
         // Create the user's Firestore profile
         const userRef = doc(db, 'users', user.uid);
         
+        
         await setDoc(userRef, {
             email: user.email,
             firstName: fistName,
             lastName: lastName,
             createdAt: serverTimestamp(),
-            emailVerified: user.emailVerified
-            
         });
         
         await sendEmailVerification(user, actionCodeSettings);
@@ -94,13 +120,11 @@ export const createAccount = async () => {
             window.location.href = "./src/pages/email_verification.html";
         }
         
-        
-        
     } catch (error) {
         handleSignupError(error, authUserCreated)
     } finally {
         isigning = false;
+        creatingAccount = false;
         lodingState(false);
-        
     }
 };

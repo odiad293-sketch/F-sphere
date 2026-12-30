@@ -47,7 +47,6 @@ export const googleSignIn = async () => {
                 email: user.email,
                 photoURL: user.photoURL,
                 createdAt: serverTimestamp(),
-                emailVerified: user.emailVerified
             });
         }
         // redirect to the dashboard page 

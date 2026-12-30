@@ -118,7 +118,7 @@ export function renderLoginPage() {
             <div class="signin-link-container">
                 <p class="signin-link">
                     Don't have an account?
-                    <a href="/signup.html">Sign Up</a>
+                    <a href="/index.html">Sign Up</a>
                 </p>
             </div>
             

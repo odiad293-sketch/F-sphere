@@ -1,3 +1,4 @@
+
 import {
     createUserWithEmailAndPassword,
     sendEmailVerification,
@@ -13,42 +14,44 @@ import {
 
 import { auth, db } from '../firebase_config.js';
 import { lodingState } from '../../utils/auth_UI_helper.js';
-import { handleSignupError } from "../../utils/authErrorHandler.js"
-import { displaySignupError, hideSignupError } from "../../utils/authErrorDisplayer.js"
+import { handleSignupError } from "../../utils/authErrorHandler.js";
+import { displaySignupError, hideSignupError } from "../../utils/authErrorDisplayer.js";
 
-//STATE MANAGEMENT 
-/* avoid duplicate accounts creations, 
- and also avoid the page from navigating before the date
- is been save to the database */
+// STATE MANAGEMENT
+/* avoid duplicate accounts creations,
+ and also avoid the page from navigating before the data
+ is been saved to the database */
+
 let isigning = false;
 let creatingAccount = false;
-let UserDataSaved = localStorage.getItem('UserDataSaved') ?? false;
+let userDataSaved = localStorage.getItem('UserDataSaved') === 'true';
 
 
-emailVerificationChecker()
+emailVerificationChecker();
 
-/* check if a user is authenticated but email not to verified,
- and also check if the user data is saved in the database 
- before redirecting to the verification page .*/
+/* check if a user is authenticated but email not verified,
+ and also check if the user data is saved in the database
+ before redirecting to the verification page. */
+
 function emailVerificationChecker() {
     onAuthStateChanged(auth, async (user) => {
         if (user) {
             await user.reload();
+
             if (!creatingAccount) {
                 if (user.emailVerified) {
                     // Allow dashboard access
-                    window.location.href = "./src/pages/dashboard.html"
-                } else if (UserDataSaved) {
+                    window.location.href = "./src/pages/dashboard.html";
+
+                } else if (userDataSaved) {
                     // Redirect to verification page
-                    localStorage.clear()
+                    localStorage.clear();
                     window.location.href = "./src/pages/email_verification.html";
                 }
             }
         }
     });
 }
-
-
 
 
 // Create a new account
@@ -61,7 +64,7 @@ export const createAccount = async () => {
     const password = document.getElementById('password').value;
     const lastName = document.getElementById("last-name").value.trim();
     const confirmPassword = document.getElementById('confirm-password').value;
-    
+
     hideSignupError();
 
     // Validate name
@@ -93,16 +96,22 @@ export const createAccount = async () => {
         handleCodeInApp: false
     };
 
-    //Retry Logic / account creation logic
+    // Retry Logic / account creation logic
+    
+    if (auth.currentUser) {
+    displaySignupError(
+        'Already signed in',
+        'You are already signed in. Please sign out before creating another account.'
+    );
+    lodingState(false)
+    return;
+}
 
     try {
-        console.log(email)
         let currentUser = auth.currentUser;
 
-        
-
         if (!currentUser) {
-         
+
             const userCredential = await createUserWithEmailAndPassword(
                 auth,
                 email,
@@ -112,7 +121,6 @@ export const createAccount = async () => {
             currentUser = userCredential.user;
             authUserCreated = true;
         }
-
 
         const userRef = doc(db, 'users', currentUser.uid);
         const userSnapshot = await getDoc(userRef);
@@ -124,7 +132,6 @@ export const createAccount = async () => {
                 lastName: lastName,
                 createdAt: serverTimestamp()
             });
-
         }
 
         // Send verification only if the user is not already verified
@@ -132,11 +139,19 @@ export const createAccount = async () => {
             await sendEmailVerification(currentUser, actionCodeSettings);
         }
 
-        UserDataSaved = true;
-        localStorage.setItem('UserDataSaved', "true");
+        userDataSaved = true;
+        localStorage.setItem('UserDataSaved', 'true');
+
+        // Route after successful account creation and data saving
+        if (currentUser.emailVerified) {
+            window.location.href = "./src/pages/dashboard.html";
+        } else {
+            window.location.href = "./src/pages/email_verification.html";
+        }
 
     } catch (error) {
-        handleSignupError(error, authUserCreated)
+        handleSignupError(error, authUserCreated);
+
     } finally {
         isigning = false;
         creatingAccount = false;

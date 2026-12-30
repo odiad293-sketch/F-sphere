@@ -7,7 +7,8 @@ import {
 import {
     setDoc,
     doc,
-    serverTimestamp
+    serverTimestamp,
+    getDoc
 } from 'https://www.gstatic.com/firebasejs/12.18.0/firebase-firestore.js';
 
 import { auth, db } from '../firebase_config.js';
@@ -15,15 +16,20 @@ import { lodingState } from '../../utils/auth_UI_helper.js';
 import { handleSignupError } from "../../utils/authErrorHandler.js"
 import { displaySignupError, hideSignupError } from "../../utils/authErrorDisplayer.js"
 
-// avoid duplicate accounts creations 
+//STATE MANAGEMENT 
+/* avoid duplicate accounts creations, 
+ and also avoid the page from navigating before the date
+ is been save to the database */
 let isigning = false;
-
-// avoid the page from navigating before the date is been save to the database 
 let creatingAccount = false;
+let UserDataSaved = localStorage.getItem('UserDataSaved') ?? false;
+
 
 emailVerificationChecker()
 
-// check if a user is authenticated but email not to verified
+/* check if a user is authenticated but email not to verified,
+ and also check if the user data is saved in the database 
+ before redirecting to the verification page .*/
 function emailVerificationChecker() {
     onAuthStateChanged(auth, async (user) => {
         if (user) {
@@ -32,8 +38,9 @@ function emailVerificationChecker() {
                 if (user.emailVerified) {
                     // Allow dashboard access
                     window.location.href = "./src/pages/dashboard.html"
-                } else {
+                } else if (UserDataSaved) {
                     // Redirect to verification page
+                    localStorage.clear()
                     window.location.href = "./src/pages/email_verification.html";
                 }
             }
@@ -42,11 +49,13 @@ function emailVerificationChecker() {
 }
 
 
+
+
 // Create a new account
 export const createAccount = async () => {
-    
+
     if (isigning) return;
-    
+
     const fistName = document.getElementById('first-name').value.trim();
     const email = document.getElementById('email').value.trim();
     const password = document.getElementById('password').value;
@@ -54,7 +63,7 @@ export const createAccount = async () => {
     const confirmPassword = document.getElementById('confirm-password').value;
     
     hideSignupError();
-    
+
     // Validate name
     if (fistName === "" || lastName === "") {
         displaySignupError(
@@ -63,7 +72,7 @@ export const createAccount = async () => {
         );
         return;
     }
-    
+
     // Validate passwords
     if (password !== confirmPassword) {
         displaySignupError(
@@ -72,54 +81,60 @@ export const createAccount = async () => {
         );
         return;
     }
-    
+
     isigning = true;
     creatingAccount = true;
     lodingState(true);
-    
+
     let authUserCreated = false;
-    
+
     const actionCodeSettings = {
         url: "http://127.0.0.1:5500/src/pages/email_verification.html",
         handleCodeInApp: false
     };
-    
+
+    //Retry Logic / account creation logic
+
     try {
+        console.log(email)
+        let currentUser = auth.currentUser;
+
         
-        // Create Firebase authentication account
-        const userCredential = await createUserWithEmailAndPassword(
-            auth,
-            email,
-            password
-        );
-        
-        authUserCreated = true;
-        
-        const user = userCredential.user;
-        
-        // Create the user's Firestore profile
-        const userRef = doc(db, 'users', user.uid);
-        
-        
-        await setDoc(userRef, {
-            email: user.email,
-            firstName: fistName,
-            lastName: lastName,
-            createdAt: serverTimestamp(),
-        });
-        
-        await sendEmailVerification(user, actionCodeSettings);
-        
-        // Further success handling can be added here
-        if (user.emailVerified) {
-            //  allow access to the dashboard.
-            window.location.href = "./src/pages/dashboard.html"
-            
-        } else {
-            // redirect to the verification page
-            window.location.href = "./src/pages/email_verification.html";
+
+        if (!currentUser) {
+         
+            const userCredential = await createUserWithEmailAndPassword(
+                auth,
+                email,
+                password
+            );
+
+            currentUser = userCredential.user;
+            authUserCreated = true;
         }
-        
+
+
+        const userRef = doc(db, 'users', currentUser.uid);
+        const userSnapshot = await getDoc(userRef);
+
+        if (!userSnapshot.exists()) {
+            await setDoc(userRef, {
+                email: currentUser.email,
+                firstName: fistName,
+                lastName: lastName,
+                createdAt: serverTimestamp()
+            });
+
+        }
+
+        // Send verification only if the user is not already verified
+        if (!currentUser.emailVerified && authUserCreated) {
+            await sendEmailVerification(currentUser, actionCodeSettings);
+        }
+
+        UserDataSaved = true;
+        localStorage.setItem('UserDataSaved', "true");
+
     } catch (error) {
         handleSignupError(error, authUserCreated)
     } finally {

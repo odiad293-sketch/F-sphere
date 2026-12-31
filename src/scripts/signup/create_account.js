@@ -97,15 +97,15 @@ export const createAccount = async () => {
     };
 
     // Retry Logic / account creation logic
-    
+
     if (auth.currentUser) {
-    displaySignupError(
-        'Already signed in',
-        'You are already signed in. Please sign out before creating another account.'
-    );
-    lodingState(false)
-    return;
-}
+        displaySignupError(
+            'Already signed in',
+            'You are already signed in. Please sign out before creating another account.'
+        );
+        lodingState(false)
+        return;
+    }
 
     try {
         let currentUser = auth.currentUser;

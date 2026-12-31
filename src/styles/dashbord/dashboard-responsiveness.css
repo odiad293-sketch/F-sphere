@@ -236,6 +236,27 @@
     display: none;
 }
 
+/* Responsive layout */
+@media (max-width: 480px) {
+    .profile-creation-completion-card {
+        margin: 20px auto;
+        margin-left: 10px;
+        margin-right: 10px;
+        padding: 24px 20px;
+    }
+
+    .profile-creation-completion-card h1 {
+        font-size: var(--font-large);
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .profile-creation-completion-card {
+        animation: none;
+    }
+}
+
 
 /* =========================================
    SMALL TABLETS

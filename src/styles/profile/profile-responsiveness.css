@@ -70,6 +70,7 @@
         font-size: 12px;
     }
 
+    .edit-profile-btn,
     .edit-profile-btn {
         padding: 7px;
         font-size: 11px;
@@ -88,7 +89,7 @@
         font-size: 13px;
     }
 
-      .profile-about {
+    .profile-about {
         padding: 15px;
         gap: 12px;
     }

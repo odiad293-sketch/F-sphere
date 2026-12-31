@@ -154,3 +154,119 @@
     background-color: white;
     color: #1207b1;
 }
+
+
+/* Profile completion page */
+.profile-creation-completion-card {
+    display: none;
+    flex-direction: column;
+    width:auto;
+    margin: 10px auto;
+    margin-left: 10px;
+    padding: 32px;
+
+    background: var(--bg-primary);
+    border: var(--border) solid var(--border-color);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--card-shadow);
+
+    animation: slideFromTop 0.6s ease-out both;
+}
+
+/* Card header */
+.profile-creation-completion-card header {
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+.profile-creation-completion-card h1 {
+    margin-bottom: 12px;
+
+    color: var(--text-primary);
+    font-size: var(--font-xl);
+    font-weight: 700;
+}
+
+.profile-creation-completion-card header p {
+    color: var(--text-secondary);
+    font-size: var(--font-normal);
+}
+
+/* Form */
+.profile-creation-completion-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.profile-creation-completion-card .input-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    min-height: 52px;
+    padding: 0 14px;
+
+    background: var(--bg-secondary);
+    border: var(--border) solid var(--border-color);
+    border-radius: var(--radius-medium);
+
+    transition: var(--transition-fast);
+}
+
+.profile-creation-completion-card .input-group:focus-within {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.profile-creation-completion-card .input-group span {
+    color: var(--text-secondary);
+    font-size: 21px;
+}
+
+.profile-creation-completion-card .input-group input {
+    width: 100%;
+    min-width: 0;
+    height: 48px;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    color: var(--text-primary);
+    font-family: var(--font-family);
+    font-size: var(--font-normal);
+}
+
+.profile-creation-completion-card .input-group input::placeholder {
+    color: var(--text-muted);
+}
+
+/* Save button */
+.profile-creation-completion-card button {
+    width: 100%;
+    min-height: 50px;
+    margin-top: 6px;
+
+    border: none;
+    border-radius: var(--radius-medium);
+
+    background: var(--primary-color);
+    color: var(--text-white);
+
+    font-family: var(--font-family);
+    font-size: var(--font-medium);
+    font-weight: 600;
+
+    transition: var(--transition-fast);
+}
+
+.profile-creation-completion-card button:hover {
+    background: var(--primary-hover);
+    box-shadow: var(--hover-shadow);
+}
+
+.profile-creation-completion-card button:active {
+    transform: scale(0.98);
+}
+
